@@ -1,0 +1,32 @@
+CREATE banco;
+USE banco;
+CREATE TABLE contas.CLIENTES 
+(
+    codigo 		INT,
+    nome 		VARCHAR(50) 	NOT NULL,
+    saldo 		DECIMAL(10, 2) 	NOT NULL,
+    limite 		DECIMAL(10, 2) 	NOT NULL,
+	/*A linha CONSTRAINT chk_saldo CHECK (saldo >= 0) 
+	  adiciona uma restrição de verificação à tabela. 
+	  Essa restrição garante que o valor da coluna saldo seja 
+	  sempre maior ou igual a zero. 
+	  Se uma tentativa for feita para inserir ou atualizar um 
+	  valor na coluna saldo que seja menor que zero, o 
+	  banco de dados retornará um erro e a operação será cancelada.
+	  A mesma observação vale para a linha CONSTRAINT 	chk_limite CHECK (limite >= 0)
+	*/
+    CONSTRAINT 	chk_saldo CHECK (saldo >= 0),
+    CONSTRAINT 	chk_limite CHECK (limite >= 0)
+	CONSTRAINT PK_CLIENTE_cpf PRIMARY KEY (cpf)	
+);
+CREATE TABLE contas.TRANSACAO 
+(
+    id 			INT ,
+    cliente_id 	INT,
+    valor 		DECIMAL(10, 2) 	NOT NULL,
+    data 		DATE 			NOT NULL,
+    CONSTRAINT PK_TRANSACAO_id PRIMARY KEY (id)
+	CONSTRAINT FK_TRANSACAO_cpf FOREIGN KEY (cpf) REFERENCES contas.CLIENTE(codigo),
+    CONSTRAINT chk_valor CHECK (valor >= 0)
+);
+``

@@ -1,0 +1,41 @@
+/*
+	Cursos	:
+			 
+	Objetivo:Inserir um grupo de tuplas no banco de dados criado em sala, na
+		     tabela CURSO 
+	Data: 
+	SGBD: Oracle versão 1.0 e posteriores
+	Aplica-se toda vez em que tiver a necessidade de inserir apenas uma tupla/linhas
+	
+	Esta é uma limitação imposta pelo padrão SQL/ANSI/ISO
+	O Oracle, historicamente, preferiu aderir estritamente ao padrão,limitando o INSERT
+	em uma única instrução.
+	
+   O INSERT faz parte do roll de instruções SQL/ANSI/ISO
+*/
+
+/* 	A sintaxe, padrão SQL/ISO é a seguinte:
+	
+	INSERT INTO (Nome do Schema).(Nome da tabela) (Relação das colunas que receberão informações)
+	Na declaração das colunas deve-se observar a mesma ordem estabelecida no momento da criação da tabela.
+	Na sequência inserir a cláusula VALUES.
+	Na linha seguinte à declaração da clásula VALUES, deve-se:
+	apor o parentese "(";
+	inserir os valores separados por vírgula
+	após a inserção do valor relativo à última coluna dever encerrar a linha (tupla) com
+	parentese ")" seguido de ponto e virgula ";"
+	
+	Obs1: Por default o ORACLE não confirma automaticamente as instruções 
+	      DML(INSERT, UPDATE, DELETE)
+	Obs2: Note que estamos utilizando uma sintaxe com a qualificação do schema, isto é,
+          [nome schema].[nome da tabela]
+          No entanto, você pode preferir usar a instrução sem qualificação de schema, 
+		  definindo o schema no início do script:
+          ALTER SESSION SET CURRENT_SCHEMA = [nome do schema];
+          Com esta declaração no inicio de cada script INSERT INTO, você não precisa 
+          qualificar o schema, ficando assim a sintaxe: 
+		  INSERT INTO [nome da tabela](definição das colunas) VALUES (valores das colunas)		  
+*/
+INSERT INTO APP_USER.CURSO (codcurso,siglacurso,nomecurso,integralizacao,autorizacao,reconhecimento,notarec)
+VALUES
+(120,'ADM','Bacharelado em Administração',9,'17/02/10','17/02/19',4);

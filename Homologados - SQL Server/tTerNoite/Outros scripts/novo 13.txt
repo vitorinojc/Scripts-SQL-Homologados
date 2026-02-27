@@ -1,0 +1,10 @@
+USE BDFmuSegNoite;
+INSERT INTO tSegNoite.ALUNO (ra,nomealuno,codcurso,sexo,estadocivil,datanasc,
+                        logradouro,endereco,numero,complemento,bairro,cidade,
+						uf,regiao,pais,cep,email,telefone,situacao)
+VALUES 
+(136000,'Abdenago A B Menegaci III',123,2,6,'14/09/76','Rua','A',920,'Bl 1 Ap 907','Del Castilho','RIO DE JANEIRO','RJ','SUDESTE','BR','20771580','wagnermonteiro@ig.com.br','(21) 976072983','Ativo'),
+(136001,'Abel A C Ribeiro III',126,2,7,'21/06/76','Rua','1',735,'','Piedade','RIO DE JANEIRO','RJ','SUDESTE','BR','20740540','abellferreira@yahoo.com.br','(21) 958283547','Cancelado'),
+(136002,'Abel A Cabral Feliciano Neto',138,2,8,'15/07/80','Rua','1',1969,'Ap00003','Vila Nova','ARAPONGAS','PR','SUL','BR','86707170','querson@yahoo.com.br','(43) 966448002','Trancado'),
+(136003,'Abel A Cabral Santos Primeiro',132,2,9,'19/06/86','Rua','1',832,'Ap 202','Recreio Dos Bandeirantes','RIO DE JANEIRO','RJ','SUDESTE','BR','22795090','asjuliao@gmail.com','(21) 922880140','Cancelado'),
+(136004,'Abidias A Carvalho I',121,2,10,'26/04/77','Rua','1',1970,'A','Vila California(Zona Sul)','SÃO PAULO','SP','SUDESTE','BR','4775150','abidias_bv@hotmail.com','(11) 905893044','Cancelado'),

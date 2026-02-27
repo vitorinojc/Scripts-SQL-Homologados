@@ -1,0 +1,53 @@
+/*-- 	Nome do curso: [Insira o nome do curso aqui]
+-- 		Nome da disciplina: [Insira o nome da disciplina aqui]
+-- 		RA							: [Insira o RA aqui], 
+		Nome completo				: [Insira o nome completo aqui]
+-- 		Data de criação do script	: [Insira a data de criação aqui]
+-- 		Objetivo do script			: Criar o banco de dados BDFmu2023, schema numero do ra e as tabelas EMPRESTIMO, PRODUTO, VENDA, CLIENTE e PRODUTOVENDA com suas respectivas PKs e FKs.
+*/
+CREATE DATABASE IF NOT EXISTS BDFmu2023;
+USE BDFmu2023;
+CREATE SCHEMA IF NOT EXISTS [numero do ra];
+CREATE TABLE IF NOT EXISTS [numero do ra].CLIENTE (
+    cpf varchar(11) not null,
+    nome varchar(100) not null,
+    endereco varchar(200) not null,
+    datanascimento date not null,
+    telefone varchar(20) not null,
+    salario decimal(10,2) not null,
+    PRIMARY KEY (cpf)
+);
+CREATE TABLE IF NOT EXISTS [numero do ra].PRODUTO (
+    codproduto int not null,
+    tipoproduto varchar(50) not null,
+    descricao varchar(200) not null,
+    modelo varchar(50) not null,
+    anofabricacao int not null,
+    PRIMARY KEY (codproduto)
+);
+CREATE TABLE IF NOT EXISTS [numero do ra].EMPRESTIMO (
+    codemprestimo int not null,
+    codproduto int not null,
+    cpf varchar(11) not null,
+    dataini date not null,
+    datafim date not null,
+    valorunitario decimal(10,2) not null,
+    PRIMARY KEY (codemprestimo),
+    FOREIGN KEY (codproduto) REFERENCES [numero do ra].PRODUTO(codproduto),
+    FOREIGN KEY (cpf) REFERENCES [numero do ra].CLIENTE(cpf)
+);
+CREATE TABLE IF NOT EXISTS [numero do ra].VENDA (
+    codvenda int not null auto_increment,
+    descricao varchar(200) not null,
+    datavenda date not null,
+    valorvenda decimal(10,2) not null,
+    PRIMARY KEY (codvenda)
+);
+CREATE TABLE IF NOT EXISTS [numero do ra].PRODUTOVENDA (
+    codproduto int not null,
+    codvenda int not null,
+    PRIMARY KEY (codproduto, codvenda),
+    FOREIGN KEY (codproduto) REFERENCES [numero do ra].PRODUTO(codproduto),
+    FOREIGN KEY (codvenda) REFERENCES [numero do ra].VENDA(codvenda)
+);
+Lembre-se de preencher as informações necessárias nos comentários no início do script. Além disso, você pode ajustar os tipos de dados e tamanhos das colunas de acordo com suas necessidades.

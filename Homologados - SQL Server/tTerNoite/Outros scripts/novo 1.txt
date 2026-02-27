@@ -1,0 +1,24 @@
+USE [master]
+GO
+CREATE DATABASE [FmuDB]
+GO
+USE [FmuDB]
+GO
+CREATE SCHEMA [FmuSchema]
+GO
+CREATE TABLE [FmuSchema].[CLIENTE] 
+(
+    [Idcliente]	INT 			NOT NULL,
+    [Nome] 		VARCHAR(100) 	NOT NULL,
+    [Idade] 	INT 			NOT NULL,
+	CONSTRAINT [PK_CLIENTE_idcliente] PRIMARY KEY (id)
+)
+CREATE TABLE [FmuSchema].[PEDIDO] 
+(
+    [Id] 		INT 		NOT NULL,
+    [Data] 		DATE 		NOT NULL,
+    [Valor] 	FLOAT 		NOT NULL,
+    [Idcliente] VARCHAR(50) NOT NULL,
+	CONSTRAINT [PK_PEDIDO_id] 		PRIMARY KEY (id)
+    CONSTRAINT [FK_PEDIDO_idcliente]FOREIGN KEY ([Idcliente]) REFERENCES [FmuSchema].[CLIENTE]([Id])
+)

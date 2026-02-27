@@ -1,0 +1,54 @@
+/*-- Nome do curso			: [Insira o nome do curso aqui]
+-- Nome da disciplina		: [Insira o nome da disciplina aqui]
+-- RA						: [Insira o RA aqui], Nome completo: [Insira o nome completo aqui]
+-- Data de criação do script: [Insira a data de criação aqui]
+-- Objetivo do script		: Criar o banco de dados BDFmu2023, schema numero do ra e as
+							  tabelas ANIMAL, DONOANIMAL, SERVICO e VETERINARIO com suas
+							  respectivas PKs e FKs.
+*/
+CREATE DATABASE IF NOT EXISTS BDFmu2023;
+USE BDFmu2023;
+CREATE SCHEMA IF NOT EXISTS [numero do ra];
+CREATE TABLE  IF NOT EXISTS [numero do ra].DONOANIMAL (
+    coddono 		int 			not null,
+    nomedono 		varchar(100) 	not null,
+    enderecodono 	varchar(200) 	not null,
+    telefonedono 	varchar(20) 	not null,
+    CONSTRAINT PK_DONOANIMAL_coddono	PRIMARY KEY (coddono)
+);
+CREATE TABLE IF NOT EXISTS [numero do ra].ANIMAL (
+    codanimal 		int 			not null,
+    nome 			varchar(100) 	not null,
+    datanascimento 	date 			not null,
+    peso 			decimal(10,2) 	not null,
+    codraca 		int 			not null,
+    descraça 		varchar(100) 	not null,
+    paisraca 		varchar(100) 	not null,
+    codespecie 		int 			not null,
+    descespecie 	varchar(100) 	not null,
+    coddono 		int 			not null,
+    CONSTRAINT PK_ANIMAL_codanimal	PRIMARY KEY (codanimal),
+    CONSTRAINT FK_ANIMAL_coddono	FOREIGN KEY (coddono) REFERENCES [numero do ra].DONOANIMAL(coddono)
+);
+CREATE TABLE IF NOT EXISTS [numero do ra].VETERINARIO (
+    codveterinario 	int 			not null,
+    nomeveterinario varchar(100) 	not null,
+    endereco 		varchar(200) 	not null,
+    datanascimento 	date 			not null,
+    telefone 		varchar(20) 	not null,
+    salario 		decimal(10,2) 	not null,
+    CONSTRAINT PK_VETERINARIO_codveterinario	PRIMARY KEY (codveterinario)
+);
+CREATE TABLE IF NOT EXISTS [numero do ra].SERVICO (
+    codservico 		int 			not null,
+    codanimal 		int 			not null,
+    coddono 		int 			not null,
+    codveterinario 	int 			not null,
+    descricao 		varchar(200) 	not null,
+    data 			date 			not null,
+    valor 			decimal(10,2) 	not null,
+    CONSTRAINT PK_SERVICO_codservico	 PRIMARY KEY (codservico),
+    CONSTRAINT FK_SERVICO_codanimal		 FOREIGN KEY (codanimal) REFERENCES [numero do ra].ANIMAL(codanimal),
+    CONSTRAINT FK_SERVICO_coddono		 FOREIGN KEY (coddono) REFERENCES [numero do ra].DONOANIMAL(coddono),
+    CONSTRAINT FK_SERVICO_codveterinario FOREIGN KEY (codveterinario) REFERENCES [numero do ra].VETERINARIO(codveterinario)
+);

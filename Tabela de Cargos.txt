@@ -1,0 +1,21 @@
+codcargo	nomecargo	descrição car		
+152	Analista de Negocios	Responsável pela analise do modelo de negócios dos client	20	59
+159	Programador Treinee	Responsavel pela codificação das funcionalidades do  siste	19	60
+273	Database Administrator	Responsável pela criação e manutenção de banco de 	22	55
+329	Gerente de Projetos	Responsável pela gestão de tempo e de recursos dos projet	19	59
+333	Programador Junior	Responsavel pela codificação das funcionalidades do  siste	18	60
+335	Programador Pleno	Responsavel pela codificação das funcionalidades do  siste	17	60
+351	Programador Senior	Responsavel pela codificação das funcionalidades do  siste	18	60
+370	Analista de Sistemas Junior	Desenvolvem e implantam sistemas definindo funcionalidades	27	58
+424	Analista de Sistemas Pleno	Desenvolvem e implantam sistemas definindo funcionalidades	26	58
+446	Analista de Sistemas Senior	Desenvolvem e implantam sistemas definindo funcionalidades	27	58
+522	Administrador de Redes Junior	Administram ativos de redes e seus protocolos	29	45
+526	Administrador de Redes Pleno	Administram ativos de redes e seus protocolos	28	45
+579	Administrador de Redes Senior	Administram ativos de redes e seus protocolos	29	45
+609	Analista Seg de Infraestrutura	Implementam politicas de segurança de infraestrutur	30	52
+620	Gerente  Seg de Infraestrutura	Gerenciam a segurança da infraestrutura de rede	30	48
+625	Arquiteto de dados	Modela dados a partir da descrição de requisit	18	48
+728	Arquiteto Segurança de dado	Cria politicas de acesso aos dados da empresa	28	45
+773	Assistente Administrativo	Responsável por rotinas administrativa	25	39
+968	Gerente Administrativo	Gerencia os assistentes administrativos	22	39
+973	Diretor de TIC	Responsável por toda a infraestruta de TIC na empres	14	53

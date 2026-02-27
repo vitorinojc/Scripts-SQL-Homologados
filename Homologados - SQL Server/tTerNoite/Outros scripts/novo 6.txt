@@ -1,0 +1,20 @@
+CREATE DATABASE loja;
+USE loja;
+CREATE SCHENA estoque;
+CREATE TABLE estoque.PRODUTO 
+(
+    codprod 	INT	NOT NULL,
+    nome 		VARCHAR(50) 	NOT NULL,
+    preco 		DECIMAL(8, 2) 	NOT NULL,
+    quantidade 	INT 			NOT NULL
+	CONSTRAINT 	PK_PRODUTO_codprod PRIMARY KEY (codprod)
+);
+CREATE TABLE estoque.FORNECEDOR 
+(
+    cnpj 		INT,
+    razaosocial VARCHAR(50) NOT NULL,
+    email 		VARCHAR(50),
+    telefone 	VARCHAR(15),
+	CONSTRAINT PK_FORNECEDOR_cnpj PRIMARY KEY (cnpj)
+    CONSTRAINT FK_FORNECEDOR_cnpj  FOREIGN KEY (codigo_fornecedor) REFERENCES estoque.FORNECEDOR(codigo)
+);

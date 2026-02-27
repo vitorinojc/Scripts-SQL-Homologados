@@ -1,0 +1,20 @@
+CREATE DATABASE Empresa;
+USE Empresa;
+CREATE SCHEMA rh;
+CREATE TABLE rh.FUNCIONARIO 
+(
+	id			 	INT 			NOT NULL,
+	nomefuncionario VARCHAR(50) 	NOT NULL,
+	cargo 			VARCHAR(50) 	NOT NULL,
+	salario 		DECIMAL(8, 2) 	NOT NULL,
+	CONSTRAINT 		PK_FUNCIONARIO_id PRIMARY KEY (id),
+	CONSTRAINT 		unq_nome UNIQUE (nome)
+);
+CREATE TABLE rh.DEPENDENTE 
+(
+	iddependente 	INT 		NOT NULL,
+	nomeependente 	VARCHAR(50) NOT NULL,
+	idfuncional 	INT 		NOT NULL,
+	CONSTRAINT 		PK_DEPENDENTE_iddependente 		PRIMARY KEY(iddependente),
+	CONSTRAINT		FOREIGN KEY (idfuncional) 		REFERENCES rh.FUNCIONARIO (idfuncional)
+);

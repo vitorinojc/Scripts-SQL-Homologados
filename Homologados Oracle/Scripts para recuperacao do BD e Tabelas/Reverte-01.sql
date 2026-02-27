@@ -1,0 +1,544 @@
+--------------------------------------------------------
+--  Arquivo criado - segunda-feira-mar-17-2025   
+--------------------------------------------------------
+--------------------------------------------------------
+--  DDL for Table ALUNO
+--------------------------------------------------------
+
+  CREATE TABLE "ALUNO" 
+   (	"RA" NUMBER(10,0), 
+	"NOMEALUNO" VARCHAR2(100), 
+	"CODCURSO" NUMBER(10,0), 
+	"CODGENERO" NUMBER(5,0), 
+	"CODECIVIL" NUMBER, 
+	"DATNASC" DATE, 
+	"LOGRADOURO" VARCHAR2(16), 
+	"ENDERECO" VARCHAR2(100), 
+	"NUMERO" NUMBER(5,0), 
+	"COMPLEMENTO" VARCHAR2(100), 
+	"BAIRRO" VARCHAR2(60), 
+	"CIDADE" VARCHAR2(40), 
+	"UF" VARCHAR2(3), 
+	"REGIAO" VARCHAR2(16), 
+	"PAIS" CHAR(2), 
+	"CEP" CHAR(8), 
+	"EMAIL" VARCHAR2(60), 
+	"TELEFONE" VARCHAR2(20), 
+	"SITUACAO" VARCHAR2(11)
+   ) ;
+--------------------------------------------------------
+--  DDL for Table BOLETIM
+--------------------------------------------------------
+
+  CREATE TABLE "BOLETIM" 
+   (	"CHAVEMATRICULA" CHAR(15), 
+	"CODMATRICULA" CHAR(11), 
+	"RA" NUMBER(10,0), 
+	"CODCURSO" NUMBER(10,0), 
+	"SERIE" NUMBER(3,0), 
+	"CODDISCIPLINA" NUMBER(10,0), 
+	"SIGLADISCIPLINA" VARCHAR2(17), 
+	"NOTAN1" NUMBER(5,2), 
+	"NOTAN2" NUMBER(5,2), 
+	"NOTAAPS" NUMBER(5,2)
+   ) ;
+--------------------------------------------------------
+--  DDL for Table BOLSA
+--------------------------------------------------------
+
+  CREATE TABLE "BOLSA" 
+   (	"CODBOLSA" NUMBER(*,0), 
+	"TIPOBOLSA" VARCHAR2(10), 
+	"DESCONTO" NUMBER(3,2)
+   ) ;
+--------------------------------------------------------
+--  DDL for Table BOLSISTA
+--------------------------------------------------------
+
+  CREATE TABLE "BOLSISTA" 
+   (	"RA" NUMBER(10,0), 
+	"CODCURSO" NUMBER(10,0), 
+	"CODBOLSA" NUMBER(10,0)
+   ) ;
+--------------------------------------------------------
+--  DDL for Table CURSO
+--------------------------------------------------------
+
+  CREATE TABLE "CURSO" 
+   (	"CODCURSO" NUMBER(*,0), 
+	"SIGLACURSO" VARCHAR2(10), 
+	"NOMECURSO" VARCHAR2(60), 
+	"INTEGRALIZACAO" NUMBER(*,0), 
+	"AUTORIZACAO" DATE, 
+	"RECONHECIMENTO" DATE, 
+	"NOTAREC" NUMBER(5,2)
+   ) ;
+--------------------------------------------------------
+--  DDL for Table DEPARTAMENTO
+--------------------------------------------------------
+
+  CREATE TABLE "DEPARTAMENTO" 
+   (	"CODDEPTO" NUMBER(*,0), 
+	"NOMDEPTO" VARCHAR2(50), 
+	"CODFACULDADE" NUMBER(*,0), 
+	"CODCOORDENADOR" NUMBER(*,0)
+   ) ;
+--------------------------------------------------------
+--  DDL for Table DISCIPLINA
+--------------------------------------------------------
+
+  CREATE TABLE "DISCIPLINA" 
+   (	"CODDISCIPLINA" NUMBER(10,0), 
+	"CHAVEDISCIPLINA" VARCHAR2(17), 
+	"CODCURSO" NUMBER(10,0), 
+	"CODDEPTO" NUMBER(10,0), 
+	"NOMEDISCIPLINA" VARCHAR2(80), 
+	"SERIECURSO" NUMBER(3,0)
+   ) ;
+--------------------------------------------------------
+--  DDL for Table ESTADOCIVIL
+--------------------------------------------------------
+
+  CREATE TABLE "ESTADOCIVIL" 
+   (	"CODECIVIL" NUMBER(5,0), 
+	"ESTADOCIVIL" VARCHAR2(10)
+   ) ;
+--------------------------------------------------------
+--  DDL for Table FACULDADE
+--------------------------------------------------------
+
+  CREATE TABLE "FACULDADE" 
+   (	"CODFACULDADE" NUMBER(*,0), 
+	"SIGLAFACULDADE" VARCHAR2(4), 
+	"NOMEFACULDADE" VARCHAR2(70), 
+	"CODUNIDADE" NUMBER(*,0), 
+	"ENDERECO" VARCHAR2(70)
+   ) ;
+--------------------------------------------------------
+--  DDL for Table GENERO
+--------------------------------------------------------
+
+  CREATE TABLE "GENERO" 
+   (	"CODGENERO" NUMBER(5,0), 
+	"GENERO" VARCHAR2(70), 
+	"DESCRICAO" VARCHAR2(212)
+   ) ;
+--------------------------------------------------------
+--  DDL for Table GRADE
+--------------------------------------------------------
+
+  CREATE TABLE "GRADE" 
+   (	"CODMATRICULA" CHAR(11), 
+	"CHAVEMATRICULA" CHAR(15), 
+	"UNIDADE" VARCHAR2(10), 
+	"CODCOORDENADOR" NUMBER(10,0), 
+	"SIGLACURSO" CHAR(6), 
+	"CODCURSO" CHAR(3), 
+	"SERIE" NUMBER(3,0), 
+	"CODDISCIPLINA" NUMBER(10,0), 
+	"ANOAGENDA" NUMBER(4,0), 
+	"SEMLETIVO" NUMBER(2,0), 
+	"SIGLADISCIPLINA" VARCHAR2(18), 
+	"CODTURMA" CHAR(7), 
+	"SIGLATURNO" CHAR(2), 
+	"HORARIO" CHAR(12), 
+	"DIASSEMANA" VARCHAR2(13), 
+	"CODPROFESSOR" NUMBER(10,0), 
+	"CODTITULACAO" NUMBER(10,0)
+   ) ;
+--------------------------------------------------------
+--  DDL for Table MATRICULA
+--------------------------------------------------------
+
+  CREATE TABLE "MATRICULA" 
+   (	"CHAVEMATRICULA" CHAR(15), 
+	"CODMATRICULA" CHAR(11), 
+	"RA" NUMBER(10,0), 
+	"CODCURSO" NUMBER(10,0), 
+	"SERIE" NUMBER(3,0), 
+	"CODTURNO" NUMBER(3,0), 
+	"CODUNIDADE" NUMBER(10,0), 
+	"UNIDADE" VARCHAR2(10), 
+	"CODTURMA" CHAR(7), 
+	"SIGLATURNO" CHAR(2), 
+	"TIPOCURSO" VARCHAR2(12), 
+	"DATAMATRICULA" DATE, 
+	"CODDISCIPLINA" NUMBER(10,0), 
+	"ACRONDISCIPLINA" VARCHAR2(17), 
+	"SITUACAO" VARCHAR2(11)
+   ) ;
+--------------------------------------------------------
+--  DDL for Table PAGAMENTO
+--------------------------------------------------------
+
+  CREATE TABLE "PAGAMENTO" 
+   (	"CODPAGAMENTO" NUMBER(10,0), 
+	"CODTIPOCURSO" NUMBER(10,0), 
+	"CODTITULACAO" NUMBER(10,0), 
+	"NIVEL" NUMBER(3,0), 
+	"CODCARREIRA" NUMBER(3,0), 
+	"VALORHORAULA" NUMBER(6,2), 
+	"HORAATIVIDADE" NUMBER(6,2), 
+	"DSR" NUMBER(8,2)
+   ) ;
+--------------------------------------------------------
+--  DDL for Table PROFESSOR
+--------------------------------------------------------
+
+  CREATE TABLE "PROFESSOR" 
+   (	"CODPROFESSOR" NUMBER(*,0), 
+	"NOMEPROF" VARCHAR2(60), 
+	"DATNASC" DATE, 
+	"CODGENERO" NUMBER(*,0), 
+	"DATADMISSAO" DATE, 
+	"CODTITULACAO" NUMBER(*,0), 
+	"CODDEPTO" NUMBER(*,0)
+   ) ;
+--------------------------------------------------------
+--  DDL for Table REGIMETRABALHO
+--------------------------------------------------------
+
+  CREATE TABLE "REGIMETRABALHO" 
+   (	"CODREGIME" NUMBER(*,0), 
+	"REGIME" VARCHAR2(15), 
+	"QTDEHORA" NUMBER(*,0)
+   ) ;
+--------------------------------------------------------
+--  DDL for Table TIPOCURSO
+--------------------------------------------------------
+
+  CREATE TABLE "TIPOCURSO" 
+   (	"CODTIPOCURSO" NUMBER(10,0), 
+	"TIPOCURSO" VARCHAR2(32)
+   ) ;
+--------------------------------------------------------
+--  DDL for Table TITULACAO
+--------------------------------------------------------
+
+  CREATE TABLE "TITULACAO" 
+   (	"CODTITULACAO" NUMBER(*,0), 
+	"TITULACAO" VARCHAR2(30)
+   ) ;
+--------------------------------------------------------
+--  DDL for Table UNIDADE
+--------------------------------------------------------
+
+  CREATE TABLE "UNIDADE" 
+   (	"CODUNIDADE" NUMBER(*,0), 
+	"NOMEUNIDADE" VARCHAR2(15)
+   ) ;
+--------------------------------------------------------
+--  DDL for Table VALORCURSO
+--------------------------------------------------------
+
+  CREATE TABLE "VALORCURSO" 
+   (	"CODCURSO" NUMBER(*,0), 
+	"SEMLETIVO" NUMBER(*,0), 
+	"ANO" NUMBER(*,0), 
+	"VALOR" NUMBER(8,2), 
+	"MAJORACAO" DATE
+   ) ;
+--------------------------------------------------------
+--  Constraints for Table ALUNO
+--------------------------------------------------------
+
+  ALTER TABLE "ALUNO" MODIFY ("RA" NOT NULL ENABLE);
+  ALTER TABLE "ALUNO" MODIFY ("NOMEALUNO" NOT NULL ENABLE);
+  ALTER TABLE "ALUNO" MODIFY ("CODCURSO" NOT NULL ENABLE);
+  ALTER TABLE "ALUNO" MODIFY ("CODGENERO" NOT NULL ENABLE);
+  ALTER TABLE "ALUNO" MODIFY ("CODECIVIL" NOT NULL ENABLE);
+  ALTER TABLE "ALUNO" MODIFY ("DATNASC" NOT NULL ENABLE);
+  ALTER TABLE "ALUNO" MODIFY ("SITUACAO" NOT NULL ENABLE);
+  ALTER TABLE "ALUNO" ADD CONSTRAINT "PK_ALUNO" PRIMARY KEY ("RA")
+  USING INDEX  ENABLE;
+--------------------------------------------------------
+--  Constraints for Table BOLETIM
+--------------------------------------------------------
+
+  ALTER TABLE "BOLETIM" MODIFY ("CHAVEMATRICULA" NOT NULL ENABLE);
+  ALTER TABLE "BOLETIM" MODIFY ("CODMATRICULA" NOT NULL ENABLE);
+  ALTER TABLE "BOLETIM" MODIFY ("RA" NOT NULL ENABLE);
+  ALTER TABLE "BOLETIM" MODIFY ("CODCURSO" NOT NULL ENABLE);
+  ALTER TABLE "BOLETIM" MODIFY ("SERIE" NOT NULL ENABLE);
+  ALTER TABLE "BOLETIM" MODIFY ("CODDISCIPLINA" NOT NULL ENABLE);
+  ALTER TABLE "BOLETIM" MODIFY ("SIGLADISCIPLINA" NOT NULL ENABLE);
+  ALTER TABLE "BOLETIM" ADD CONSTRAINT "PK_BOLETIM_CHAVEMATRICULA" PRIMARY KEY ("CHAVEMATRICULA")
+  USING INDEX  ENABLE;
+--------------------------------------------------------
+--  Constraints for Table BOLSA
+--------------------------------------------------------
+
+  ALTER TABLE "BOLSA" MODIFY ("CODBOLSA" NOT NULL ENABLE);
+  ALTER TABLE "BOLSA" MODIFY ("TIPOBOLSA" NOT NULL ENABLE);
+  ALTER TABLE "BOLSA" MODIFY ("DESCONTO" NOT NULL ENABLE);
+  ALTER TABLE "BOLSA" ADD CONSTRAINT "PK_BOLSA_CODBOLSA" PRIMARY KEY ("CODBOLSA")
+  USING INDEX  ENABLE;
+--------------------------------------------------------
+--  Constraints for Table BOLSISTA
+--------------------------------------------------------
+
+  ALTER TABLE "BOLSISTA" MODIFY ("RA" NOT NULL ENABLE);
+  ALTER TABLE "BOLSISTA" MODIFY ("CODCURSO" NOT NULL ENABLE);
+  ALTER TABLE "BOLSISTA" MODIFY ("CODBOLSA" NOT NULL ENABLE);
+  ALTER TABLE "BOLSISTA" ADD CONSTRAINT "PK_BOLSISTA" PRIMARY KEY ("RA")
+  USING INDEX  ENABLE;
+--------------------------------------------------------
+--  Constraints for Table CURSO
+--------------------------------------------------------
+
+  ALTER TABLE "CURSO" MODIFY ("CODCURSO" NOT NULL ENABLE);
+  ALTER TABLE "CURSO" MODIFY ("SIGLACURSO" NOT NULL ENABLE);
+  ALTER TABLE "CURSO" MODIFY ("NOMECURSO" NOT NULL ENABLE);
+  ALTER TABLE "CURSO" MODIFY ("INTEGRALIZACAO" NOT NULL ENABLE);
+  ALTER TABLE "CURSO" MODIFY ("AUTORIZACAO" NOT NULL ENABLE);
+  ALTER TABLE "CURSO" MODIFY ("NOTAREC" NOT NULL ENABLE);
+  ALTER TABLE "CURSO" ADD CONSTRAINT "PK_CURSO_CODCURSO" PRIMARY KEY ("CODCURSO")
+  USING INDEX  ENABLE;
+--------------------------------------------------------
+--  Constraints for Table DEPARTAMENTO
+--------------------------------------------------------
+
+  ALTER TABLE "DEPARTAMENTO" MODIFY ("CODDEPTO" NOT NULL ENABLE);
+  ALTER TABLE "DEPARTAMENTO" MODIFY ("NOMDEPTO" NOT NULL ENABLE);
+  ALTER TABLE "DEPARTAMENTO" MODIFY ("CODFACULDADE" NOT NULL ENABLE);
+  ALTER TABLE "DEPARTAMENTO" MODIFY ("CODCOORDENADOR" NOT NULL ENABLE);
+  ALTER TABLE "DEPARTAMENTO" ADD CONSTRAINT "PK_DEPARTAMENTO_CODDEPTO" PRIMARY KEY ("CODDEPTO")
+  USING INDEX  ENABLE;
+--------------------------------------------------------
+--  Constraints for Table DISCIPLINA
+--------------------------------------------------------
+
+  ALTER TABLE "DISCIPLINA" MODIFY ("CODDISCIPLINA" NOT NULL ENABLE);
+  ALTER TABLE "DISCIPLINA" MODIFY ("CHAVEDISCIPLINA" NOT NULL ENABLE);
+  ALTER TABLE "DISCIPLINA" MODIFY ("CODCURSO" NOT NULL ENABLE);
+  ALTER TABLE "DISCIPLINA" MODIFY ("CODDEPTO" NOT NULL ENABLE);
+  ALTER TABLE "DISCIPLINA" MODIFY ("NOMEDISCIPLINA" NOT NULL ENABLE);
+  ALTER TABLE "DISCIPLINA" MODIFY ("SERIECURSO" NOT NULL ENABLE);
+  ALTER TABLE "DISCIPLINA" ADD CONSTRAINT "PK_DISCIPLINA" PRIMARY KEY ("CODDISCIPLINA")
+  USING INDEX  ENABLE;
+--------------------------------------------------------
+--  Constraints for Table ESTADOCIVIL
+--------------------------------------------------------
+
+  ALTER TABLE "ESTADOCIVIL" MODIFY ("CODECIVIL" NOT NULL ENABLE);
+  ALTER TABLE "ESTADOCIVIL" MODIFY ("ESTADOCIVIL" NOT NULL ENABLE);
+  ALTER TABLE "ESTADOCIVIL" ADD CONSTRAINT "PK_ESTADOCIVIL" PRIMARY KEY ("CODECIVIL")
+  USING INDEX  ENABLE;
+--------------------------------------------------------
+--  Constraints for Table FACULDADE
+--------------------------------------------------------
+
+  ALTER TABLE "FACULDADE" MODIFY ("CODFACULDADE" NOT NULL ENABLE);
+  ALTER TABLE "FACULDADE" MODIFY ("SIGLAFACULDADE" NOT NULL ENABLE);
+  ALTER TABLE "FACULDADE" MODIFY ("NOMEFACULDADE" NOT NULL ENABLE);
+  ALTER TABLE "FACULDADE" MODIFY ("CODUNIDADE" NOT NULL ENABLE);
+  ALTER TABLE "FACULDADE" MODIFY ("ENDERECO" NOT NULL ENABLE);
+  ALTER TABLE "FACULDADE" ADD CONSTRAINT "PK_FACULDADE_CODFACULDADE" PRIMARY KEY ("CODFACULDADE")
+  USING INDEX  ENABLE;
+--------------------------------------------------------
+--  Constraints for Table GENERO
+--------------------------------------------------------
+
+  ALTER TABLE "GENERO" MODIFY ("CODGENERO" NOT NULL ENABLE);
+  ALTER TABLE "GENERO" MODIFY ("GENERO" NOT NULL ENABLE);
+  ALTER TABLE "GENERO" ADD CONSTRAINT "PK_GENERO" PRIMARY KEY ("CODGENERO")
+  USING INDEX  ENABLE;
+--------------------------------------------------------
+--  Constraints for Table GRADE
+--------------------------------------------------------
+
+  ALTER TABLE "GRADE" MODIFY ("CODMATRICULA" NOT NULL ENABLE);
+  ALTER TABLE "GRADE" MODIFY ("CHAVEMATRICULA" NOT NULL ENABLE);
+  ALTER TABLE "GRADE" MODIFY ("UNIDADE" NOT NULL ENABLE);
+  ALTER TABLE "GRADE" MODIFY ("CODCOORDENADOR" NOT NULL ENABLE);
+  ALTER TABLE "GRADE" MODIFY ("SIGLACURSO" NOT NULL ENABLE);
+  ALTER TABLE "GRADE" MODIFY ("CODCURSO" NOT NULL ENABLE);
+  ALTER TABLE "GRADE" MODIFY ("SERIE" NOT NULL ENABLE);
+  ALTER TABLE "GRADE" MODIFY ("CODDISCIPLINA" NOT NULL ENABLE);
+  ALTER TABLE "GRADE" MODIFY ("ANOAGENDA" NOT NULL ENABLE);
+  ALTER TABLE "GRADE" MODIFY ("SEMLETIVO" NOT NULL ENABLE);
+  ALTER TABLE "GRADE" MODIFY ("SIGLADISCIPLINA" NOT NULL ENABLE);
+  ALTER TABLE "GRADE" MODIFY ("CODTURMA" NOT NULL ENABLE);
+  ALTER TABLE "GRADE" MODIFY ("SIGLATURNO" NOT NULL ENABLE);
+  ALTER TABLE "GRADE" MODIFY ("HORARIO" NOT NULL ENABLE);
+  ALTER TABLE "GRADE" MODIFY ("DIASSEMANA" NOT NULL ENABLE);
+  ALTER TABLE "GRADE" MODIFY ("CODPROFESSOR" NOT NULL ENABLE);
+  ALTER TABLE "GRADE" MODIFY ("CODTITULACAO" NOT NULL ENABLE);
+  ALTER TABLE "GRADE" ADD CONSTRAINT "PK_GRADE" PRIMARY KEY ("CHAVEMATRICULA")
+  USING INDEX  ENABLE;
+--------------------------------------------------------
+--  Constraints for Table MATRICULA
+--------------------------------------------------------
+
+  ALTER TABLE "MATRICULA" MODIFY ("CHAVEMATRICULA" NOT NULL ENABLE);
+  ALTER TABLE "MATRICULA" MODIFY ("CODMATRICULA" NOT NULL ENABLE);
+  ALTER TABLE "MATRICULA" MODIFY ("RA" NOT NULL ENABLE);
+  ALTER TABLE "MATRICULA" MODIFY ("CODCURSO" NOT NULL ENABLE);
+  ALTER TABLE "MATRICULA" MODIFY ("SERIE" NOT NULL ENABLE);
+  ALTER TABLE "MATRICULA" MODIFY ("CODTURNO" NOT NULL ENABLE);
+  ALTER TABLE "MATRICULA" MODIFY ("CODUNIDADE" NOT NULL ENABLE);
+  ALTER TABLE "MATRICULA" MODIFY ("UNIDADE" NOT NULL ENABLE);
+  ALTER TABLE "MATRICULA" MODIFY ("CODTURMA" NOT NULL ENABLE);
+  ALTER TABLE "MATRICULA" MODIFY ("SIGLATURNO" NOT NULL ENABLE);
+  ALTER TABLE "MATRICULA" MODIFY ("TIPOCURSO" NOT NULL ENABLE);
+  ALTER TABLE "MATRICULA" MODIFY ("DATAMATRICULA" NOT NULL ENABLE);
+  ALTER TABLE "MATRICULA" MODIFY ("CODDISCIPLINA" NOT NULL ENABLE);
+  ALTER TABLE "MATRICULA" MODIFY ("ACRONDISCIPLINA" NOT NULL ENABLE);
+  ALTER TABLE "MATRICULA" MODIFY ("SITUACAO" NOT NULL ENABLE);
+  ALTER TABLE "MATRICULA" ADD CONSTRAINT "PK_MATRICULA" PRIMARY KEY ("CHAVEMATRICULA")
+  USING INDEX  ENABLE;
+--------------------------------------------------------
+--  Constraints for Table PAGAMENTO
+--------------------------------------------------------
+
+  ALTER TABLE "PAGAMENTO" MODIFY ("CODPAGAMENTO" NOT NULL ENABLE);
+  ALTER TABLE "PAGAMENTO" MODIFY ("CODTIPOCURSO" NOT NULL ENABLE);
+  ALTER TABLE "PAGAMENTO" MODIFY ("CODTITULACAO" NOT NULL ENABLE);
+  ALTER TABLE "PAGAMENTO" MODIFY ("NIVEL" NOT NULL ENABLE);
+  ALTER TABLE "PAGAMENTO" ADD CONSTRAINT "PK_PAGAMENTO" PRIMARY KEY ("CODPAGAMENTO")
+  USING INDEX  ENABLE;
+  ALTER TABLE "PAGAMENTO" MODIFY ("CODCARREIRA" NOT NULL ENABLE);
+  ALTER TABLE "PAGAMENTO" MODIFY ("VALORHORAULA" NOT NULL ENABLE);
+  ALTER TABLE "PAGAMENTO" MODIFY ("HORAATIVIDADE" NOT NULL ENABLE);
+  ALTER TABLE "PAGAMENTO" MODIFY ("DSR" NOT NULL ENABLE);
+--------------------------------------------------------
+--  Constraints for Table PROFESSOR
+--------------------------------------------------------
+
+  ALTER TABLE "PROFESSOR" MODIFY ("CODPROFESSOR" NOT NULL ENABLE);
+  ALTER TABLE "PROFESSOR" MODIFY ("NOMEPROF" NOT NULL ENABLE);
+  ALTER TABLE "PROFESSOR" MODIFY ("DATNASC" NOT NULL ENABLE);
+  ALTER TABLE "PROFESSOR" MODIFY ("CODGENERO" NOT NULL ENABLE);
+  ALTER TABLE "PROFESSOR" MODIFY ("DATADMISSAO" NOT NULL ENABLE);
+  ALTER TABLE "PROFESSOR" MODIFY ("CODTITULACAO" NOT NULL ENABLE);
+  ALTER TABLE "PROFESSOR" MODIFY ("CODDEPTO" NOT NULL ENABLE);
+  ALTER TABLE "PROFESSOR" ADD CONSTRAINT "PK_PROFESSOR_CODPROFESSOR" PRIMARY KEY ("CODPROFESSOR")
+  USING INDEX  ENABLE;
+--------------------------------------------------------
+--  Constraints for Table REGIMETRABALHO
+--------------------------------------------------------
+
+  ALTER TABLE "REGIMETRABALHO" MODIFY ("CODREGIME" NOT NULL ENABLE);
+  ALTER TABLE "REGIMETRABALHO" MODIFY ("REGIME" NOT NULL ENABLE);
+  ALTER TABLE "REGIMETRABALHO" MODIFY ("QTDEHORA" NOT NULL ENABLE);
+  ALTER TABLE "REGIMETRABALHO" ADD CONSTRAINT "PK_REGIMETRABALHO_CODREGIME" PRIMARY KEY ("CODREGIME")
+  USING INDEX  ENABLE;
+--------------------------------------------------------
+--  Constraints for Table TIPOCURSO
+--------------------------------------------------------
+
+  ALTER TABLE "TIPOCURSO" MODIFY ("CODTIPOCURSO" NOT NULL ENABLE);
+  ALTER TABLE "TIPOCURSO" MODIFY ("TIPOCURSO" NOT NULL ENABLE);
+  ALTER TABLE "TIPOCURSO" ADD CONSTRAINT "PK_TIPOCURSO" PRIMARY KEY ("CODTIPOCURSO")
+  USING INDEX  ENABLE;
+--------------------------------------------------------
+--  Constraints for Table TITULACAO
+--------------------------------------------------------
+
+  ALTER TABLE "TITULACAO" MODIFY ("CODTITULACAO" NOT NULL ENABLE);
+  ALTER TABLE "TITULACAO" MODIFY ("TITULACAO" NOT NULL ENABLE);
+  ALTER TABLE "TITULACAO" ADD CONSTRAINT "PK_TITULACAO_CODTITULACAO" PRIMARY KEY ("CODTITULACAO")
+  USING INDEX  ENABLE;
+--------------------------------------------------------
+--  Constraints for Table UNIDADE
+--------------------------------------------------------
+
+  ALTER TABLE "UNIDADE" MODIFY ("CODUNIDADE" NOT NULL ENABLE);
+  ALTER TABLE "UNIDADE" MODIFY ("NOMEUNIDADE" NOT NULL ENABLE);
+  ALTER TABLE "UNIDADE" ADD CONSTRAINT "PK_UNIDADE_CODUNIDADE" PRIMARY KEY ("CODUNIDADE")
+  USING INDEX  ENABLE;
+--------------------------------------------------------
+--  Constraints for Table VALORCURSO
+--------------------------------------------------------
+
+  ALTER TABLE "VALORCURSO" MODIFY ("CODCURSO" NOT NULL ENABLE);
+  ALTER TABLE "VALORCURSO" MODIFY ("SEMLETIVO" NOT NULL ENABLE);
+  ALTER TABLE "VALORCURSO" MODIFY ("ANO" NOT NULL ENABLE);
+  ALTER TABLE "VALORCURSO" MODIFY ("VALOR" NOT NULL ENABLE);
+  ALTER TABLE "VALORCURSO" MODIFY ("MAJORACAO" NOT NULL ENABLE);
+  ALTER TABLE "VALORCURSO" ADD CONSTRAINT "PK_VALORCURSO_CODCURSO" PRIMARY KEY ("CODCURSO")
+  USING INDEX  ENABLE;
+--------------------------------------------------------
+--  Ref Constraints for Table ALUNO
+--------------------------------------------------------
+
+  ALTER TABLE "ALUNO" ADD CONSTRAINT "FK_ALUNO_CURSO" FOREIGN KEY ("CODCURSO")
+	  REFERENCES "CURSO" ("CODCURSO") ENABLE;
+  ALTER TABLE "ALUNO" ADD CONSTRAINT "FK_ALUNO_SEXO" FOREIGN KEY ("CODGENERO")
+	  REFERENCES "GENERO" ("CODGENERO") ENABLE;
+  ALTER TABLE "ALUNO" ADD CONSTRAINT "FK_ALUNO_CODECIVIL" FOREIGN KEY ("CODECIVIL")
+	  REFERENCES "ESTADOCIVIL" ("CODECIVIL") ENABLE;
+--------------------------------------------------------
+--  Ref Constraints for Table BOLETIM
+--------------------------------------------------------
+
+  ALTER TABLE "BOLETIM" ADD CONSTRAINT "FK_BOLETIM_CURSO" FOREIGN KEY ("CODCURSO")
+	  REFERENCES "CURSO" ("CODCURSO") ENABLE;
+  ALTER TABLE "BOLETIM" ADD CONSTRAINT "FK_BOLETIM_DISCIPLINA" FOREIGN KEY ("CODDISCIPLINA")
+	  REFERENCES "DISCIPLINA" ("CODDISCIPLINA") ENABLE;
+--------------------------------------------------------
+--  Ref Constraints for Table BOLSISTA
+--------------------------------------------------------
+
+  ALTER TABLE "BOLSISTA" ADD CONSTRAINT "FK_BOLSISTA_CURSO" FOREIGN KEY ("CODCURSO")
+	  REFERENCES "CURSO" ("CODCURSO") ENABLE;
+  ALTER TABLE "BOLSISTA" ADD CONSTRAINT "FK_BOLSISTA_BOLSA" FOREIGN KEY ("CODBOLSA")
+	  REFERENCES "BOLSA" ("CODBOLSA") ENABLE;
+--------------------------------------------------------
+--  Ref Constraints for Table DISCIPLINA
+--------------------------------------------------------
+
+  ALTER TABLE "DISCIPLINA" ADD CONSTRAINT "FK_DISCIPLINA_CURSO" FOREIGN KEY ("CODCURSO")
+	  REFERENCES "CURSO" ("CODCURSO") ENABLE;
+  ALTER TABLE "DISCIPLINA" ADD CONSTRAINT "FK_DISCIPLINA_CODDEPTO" FOREIGN KEY ("CODDEPTO")
+	  REFERENCES "DEPARTAMENTO" ("CODDEPTO") ENABLE;
+--------------------------------------------------------
+--  Ref Constraints for Table FACULDADE
+--------------------------------------------------------
+
+  ALTER TABLE "FACULDADE" ADD CONSTRAINT "FK_FACULDADE_CODUNIDADE" FOREIGN KEY ("CODUNIDADE")
+	  REFERENCES "UNIDADE" ("CODUNIDADE") ENABLE;
+--------------------------------------------------------
+--  Ref Constraints for Table GRADE
+--------------------------------------------------------
+
+  ALTER TABLE "GRADE" ADD CONSTRAINT "FK_GRADE_COORDENADOR" FOREIGN KEY ("CODCOORDENADOR")
+	  REFERENCES "PROFESSOR" ("CODPROFESSOR") ENABLE;
+  ALTER TABLE "GRADE" ADD CONSTRAINT "FK_GRADE_DISCIPLINA" FOREIGN KEY ("CODDISCIPLINA")
+	  REFERENCES "DISCIPLINA" ("CODDISCIPLINA") ENABLE;
+  ALTER TABLE "GRADE" ADD CONSTRAINT "FK_GRADE_PROFESSOR" FOREIGN KEY ("CODPROFESSOR")
+	  REFERENCES "PROFESSOR" ("CODPROFESSOR") ENABLE;
+  ALTER TABLE "GRADE" ADD CONSTRAINT "FK_GRADE_TITULACAO" FOREIGN KEY ("CODTITULACAO")
+	  REFERENCES "TITULACAO" ("CODTITULACAO") ENABLE;
+--------------------------------------------------------
+--  Ref Constraints for Table MATRICULA
+--------------------------------------------------------
+
+  ALTER TABLE "MATRICULA" ADD CONSTRAINT "FK_MATRICULA_CURSO" FOREIGN KEY ("CODCURSO")
+	  REFERENCES "CURSO" ("CODCURSO") ENABLE;
+  ALTER TABLE "MATRICULA" ADD CONSTRAINT "FK_MATRICULA_DISCIPLINA" FOREIGN KEY ("CODDISCIPLINA")
+	  REFERENCES "DISCIPLINA" ("CODDISCIPLINA") ENABLE;
+  ALTER TABLE "MATRICULA" ADD CONSTRAINT "FK_MATRICULA_UNIDADE" FOREIGN KEY ("CODUNIDADE")
+	  REFERENCES "UNIDADE" ("CODUNIDADE") ENABLE;
+--------------------------------------------------------
+--  Ref Constraints for Table PAGAMENTO
+--------------------------------------------------------
+
+  ALTER TABLE "PAGAMENTO" ADD CONSTRAINT "FK_PAGAMENTO_TIPOCURSO" FOREIGN KEY ("CODTIPOCURSO")
+	  REFERENCES "TIPOCURSO" ("CODTIPOCURSO") ENABLE;
+  ALTER TABLE "PAGAMENTO" ADD CONSTRAINT "FK_PAGAMENTO_TITULACAO" FOREIGN KEY ("CODTITULACAO")
+	  REFERENCES "TITULACAO" ("CODTITULACAO") ENABLE;
+--------------------------------------------------------
+--  Ref Constraints for Table PROFESSOR
+--------------------------------------------------------
+
+  ALTER TABLE "PROFESSOR" ADD CONSTRAINT "FK_PROFESSOR_CODDEPTO" FOREIGN KEY ("CODDEPTO")
+	  REFERENCES "DEPARTAMENTO" ("CODDEPTO") ENABLE;
+  ALTER TABLE "PROFESSOR" ADD CONSTRAINT "FK_PROFESSOR_CODTITULACAO" FOREIGN KEY ("CODTITULACAO")
+	  REFERENCES "TITULACAO" ("CODTITULACAO") ENABLE;
+--------------------------------------------------------
+--  Ref Constraints for Table VALORCURSO
+--------------------------------------------------------
+
+  ALTER TABLE "VALORCURSO" ADD CONSTRAINT "FK_VALORCURSO_CODCURSO" FOREIGN KEY ("CODCURSO")
+	  REFERENCES "CURSO" ("CODCURSO") ENABLE;

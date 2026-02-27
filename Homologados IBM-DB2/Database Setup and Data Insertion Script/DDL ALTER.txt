@@ -1,0 +1,74 @@
+PRINCIPAIS COMANDOS PARA ADMINISTRAÇÃO AMBIENTE ORACLE
+DROP USER C##t_TERNOITE CASCADE;
+
+ALTER TABLE C##T_TERNOITE.CURSO
+RENAME COLUMN NOTARECONHECIMENTO TO NOTAREC;
+
+Verificar objetos do usuário:
+SELECT object_type, object_name 
+FROM dba_objects 
+WHERE owner = 'NOME_DO_USUARIO';
+
+Verificar a estrutura de uma tabela
+
+DESCRIBE schema.nome_da_tabela;
+
+Alterar o tamanho de uma coluna.
+
+ALTER TABLE C##T_TERNOITE.CURSO
+MODIFY (NOMECURSO VARCHAR2(60));
+
+Alterar o nome de uma coluna
+
+ALTER TABLE C##T_TERNOITE.VALORCURSO
+RENAME COLUMN MAJORADO TO MAJORACAO;
+
+Alterar o tamanho da coluna ENDERECO
+
+ALTER TABLE C##T_TERNOITE.FACULDADE
+MODIFY (ENDERECO VARCHAR2(100));
+
+Alterar o tamanho da coluna SIGLAFACULDADE
+
+ALTER TABLE C##T_TERNOITE.FACULDADE
+MODIFY (SIGLAFACULDADE VARCHAR2(4));
+
+Alterar nome da coluna valorhoraula para valorhoraaula
+
+ALTER TABLE C##T_TERNOITE.PAGAMENTO
+RENAME COLUMN valorhoraula TO valorhoraaula;
+
+Alterar o tamanho da coluna NOMEPROF
+ALTER TABLE C##T_TERNOITE.PROFESSOR
+MODIFY (NOMEPROF VARCHAR2(50));
+
+ALTER TABLE C##T_TERNOITE.GENERO
+ADD descricao VARCHAR2(200);
+
+ALTER TABLE C##T_TERNOITE.ALUNO
+RENAME COLUMN idade TO datnasc;
+
+ALTER TABLE C##T_TERNOITE.ALUNO
+MODIFY DATNASC DATE;
+
+SELECT *
+FROM C##T_TERNOITE.ALUNO
+
+SELECT * FROM USER_EXTERNAL_TABLES;
+
+SELECT * FROM ALL_EXTERNAL_TABLES;
+SELECT * FROM DBA_EXTERNAL_TABLES;
+
+-- Aqui precisamos EXCLUIR a variável que representa a chave primária, neste caso PK_BOLETIM_codmatricula
+ALTER TABLE C##T_TERNOITE.BOLETIM DROP CONSTRAINT PK_BOLETIM_codmatricula;
+
+-- Recriar a variável considerando a nova chave primária que agora é chavematricula
+ALTER TABLE C##T_TERNOITE.BOLETIM ADD CONSTRAINT PK_BOLETIM_chavematricula PRIMARY KEY (chavematricula);
+
+
+
+
+
+
+
+

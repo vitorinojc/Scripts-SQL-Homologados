@@ -1,0 +1,21 @@
+USE master
+GO
+CREATE DATABASE LojaVirtual
+GO
+USE LojaVirtual
+GO
+CREATE SCHEMA loja
+GO
+CREATE TABLE PRODUTOS
+(
+    id_produto INT,
+    nome_produto VARCHAR(50),
+    descricao VARCHAR(200),
+    preco DECIMAL(10,2)
+)
+CREATE TABLE PEDIDOS
+(
+    id_pedido INT,
+    data_pedido DATETIME,
+    id_cliente INT FOREIGN KEY REFERENCES clientes(id_cliente)
+)

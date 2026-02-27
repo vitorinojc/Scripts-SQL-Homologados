@@ -1,0 +1,756 @@
+501;101_092_IB;120;212;Informatica Basica;1
+502;101_092_LP;120;214;Lingua Portuguesa I;1
+503;101_092_M;120;211;Matematica I;1
+504;101_092_PPI;120;215;Projeto Profissional Interdisciplinar I;1
+505;102_092_CG;120;216;Contabilidade Geral;2
+506;102_092_LP;120;214;Lingua Portuguesa II;2
+507;102_092_M;120;211;Matematica II;2
+508;102_092_PPI;120;215;Projeto Profissional Interdisciplinar II;2
+509;102_092_TGA;120;215;Teoria Geral da Administracao;2
+510;103_081_CG;120;216;Contabilidade Geral;3
+511;103_081_E;120;211;Estatistica I;3
+512;103_081_LT;120;215;Legislacao Trabalhista;3
+513;103_081_M;120;215;Macroeconomia;3
+514;103_081_PPIN;120;215;Projeto Profissional Interdisciplinar III;3
+515;103_092_CO;120;215;Comportamento Organizacional;3
+516;103_092_E;120;211;Estatistica I;3
+517;103_092_LT;120;215;Legislacao Trabalhista;3
+518;103_092_M;120;215;Macroeconomia;3
+519;103_092_PPI;120;215;Projeto Profissional Interdisciplinar III;3
+520;103_092_SO;120;215;Sociologia das Organizacoes;3
+521;104_081_ADF;120;216;Analise e Demonstracoes Financeiras;4
+522;104_081_CO;120;215;Comportamento Organizacional;4
+523;104_081_DEM;120;215;Direito Empresarial;4
+524;104_081_E;120;211;Estatistica II;4
+525;104_081_M;120;215;Microeconomia;4
+526;104_081_PPIN;120;215;Projeto Profissional Interdisciplinar I V;4
+527;105_081_EGPR;120;215;Estrutura e Gestao de Processos;5
+528;105_081_GTI;120;221;Gestao da Tecnologia de Informacao;5
+529;105_081_GP;120;215;Gestao de Pessoas I;5
+530;105_081_PO;120;211;Pesquisa Operacional;5
+531;105_081_PPIN;120;215;Projeto Profissional Interdisciplinar V;5
+532;106_081_FC;120;216;Financas Corporativa I;6
+533;106_081_GP;120;215;Gestao de Pessoas II;6
+534;106_081_LE;120;215;Logistica Empresarial;6
+535;106_081_M;120;215;Marketing I;6
+536;106_081_MF;120;211;Matematica Financeira;6
+537;106_081_PPI;120;215;Projeto Profissional Interdisciplinar VI;6
+538;106_081_GPE;120;215;Gestao de Pessoas II;6
+539;106_081_PPIN;120;215;Projeto Profissional Interdisciplinar VI;6
+540;107_081_AOSP;120;215;Administracao de Operacoes e Sistemas Produtivos;7
+541;107_081_FC;120;215;Financas Corporativa II;7
+542;107_081_GCP;120;215;Gestao de Custos e Precos;7
+543;107_081_M;120;215;Marketing II;7
+544;107_081_SGA;120;215;Sistema de Gestao Ambiental;7
+545;107_081_TCC;120;215;Trabalho de Conclusao de Curso I;7
+546;108_081_AOSP;120;215;Administracao de Operacoes e Sistemas Produtivos;8
+547;108_081_EC;120;215;Estrategia Corporativa;8
+548;108_081_FC;120;216;Financas Corporativa III;8
+549;108_081_JEM;120;215;Jogos de Empresa;8
+550;108_081_M;120;215;Marketing III;8
+551;108_081_PNE;120;215;Plano de Negocios;8
+552;108_081_SGA;120;215;Sistema de Gestao Ambiental;8
+553;108_081_TCC;120;215;Trabalho de Conclusao de Curso II;8
+554;108_081_JE;120;215;Jogos de Empresa;8
+555;108_081_PN;120;215;Plano de Negocios;8
+556;911_092_AP;126;213;Algoritmos e Programacao I;1
+557;911_092_IB;126;212;Informatica Basica;1
+558;911_092_LP;126;214;Lingua Portuguesa I;1
+559;911_092_M;126;211;Matematica I;1
+560;911_092_PPI;126;212;Projeto Profissional Interdisciplinar I;1
+561;912_092_AP;126;213;Algoritmos e Programacao II;2
+562;912_092_FA;126;215;Fundamentos da Administracao;2
+563;912_092_FSI;126;212;Fundamentos de Sistemas de Informacao;2
+564;912_092_LP;126;214;Lingua Portuguesa II;2
+565;912_092_M;126;211;Matematica II;2
+566;912_092_PPI;126;212;Projeto Profissional Interdisciplinar II;2
+567;913_092_CG;126;216;Contabilidade Geral;3
+568;913_092_E;126;211;Estatistica I;3
+569;913_092_ED;126;212;Estrutura de Dados;3
+570;913_092_PPI;126;212;Projeto Profissional Interdisciplinar III;3
+571;913_092_TP;126;213;Tecnicas de Programacao I;3
+572;914_092_BD;126;212;Banco de Dados I;4
+573;914_092_ESO;126;212;Engenharia de Software I;4
+574;914_092_E;126;211;Estatistica II;4
+575;914_092_MPN;126;212;Modelo de Processo de Negocios;4
+576;914_092_PPI;126;212;Projeto Profissional Interdisciplinar IV;4
+577;914_092_TP;126;213;Tecnicas de Programacao II;4
+578;914_092_ES;126;212;Engenharia de Software I;4
+579;915_092_BD;126;212;Banco de Dados II;5
+580;915_092_ESO;126;212;Engenharia de Software II;5
+581;915_092_PO;126;212;Pesquisa Operacional;5
+582;915_092_PPI;126;212;Projeto Profissional Interdisciplinar V;5
+583;915_092_TPR;126;213;Tecnicas de Programacao III;5
+584;823A_092_FCD;127;213;Fundamentos de Comunicacao de Dados;1
+585;823A_092_IA;127;212;Informatica Basica;1
+586;823A_092_LP;127;214;Lingua Portuguesa;1
+587;823A_092_MA;127;211;Matematica Aplicada;1
+588;823A_092_PPI;127;213;Projeto Profissional Interdisciplinar I;1
+589;823B_092_FBD;127;213;Fundamentos de Banco de Dados;2
+590;823B_092_FSO;127;213;Fundamentos de Sistemas Operacionais;2
+591;823B_092_ICSOR;127;213;Instalacao e Configuracao de Sistemas Operacionais de Redes;2
+592;823B_092_ICS;127;213;Instalacao e Configuracao† do SGBD I;2
+593;823B_092_PPI;127;213;Projeto Profissional Interdisciplinar II;2
+594;823C_092_ICS;127;213;Instalacao e Configuracao do SGBD II;3
+595;823C_092_MD;127;213;Modelagem de Dados;3
+596;823C_092_MPN;127;215;Modelos de Processos de Negocios;3
+597;823C_092_PPI;127;213;Projeto Profissional Interdisciplinar III;3
+598;823C_092_TDS;127;212;Tecnologia de Desenvolvimento de Sistemas;3
+599;823D_092_ICS;127;213;Instalacao e Configuracao do SGBD III;4
+600;823D_092_LBD;127;213;Linguagem de Banco de Dados;4
+601;823D_092_PPI;127;213;Projeto Profissional Interdisciplinar IV;4
+602;823D_092_TIGBD;127;213;Tecnologia de Implementacao e Gerenciamento de Banco de Dados;4
+603;823D_092_TODBD;127;213;Tecnologia para Otimizacao de Desempenho de Banco de Dados;4
+604;128A_092_FCD;128;217;Fundamentos de Comunicacao de Dados;1
+605;128A_092_IA;128;212;Informatica Basica;1
+606;128A_092_LP;128;214;Lingua Portuguesa;1
+607;128A_092_MA;128;211;Matematica Aplicada;1
+608;128A_092_PPI;128;213;Projeto Profissional Interdisciplinar I;1
+609;128B_092_FBD;128;213;Fundamentos de Banco de Dados;2
+610;128B_092_FSO;128;213;Fundamentos de Sistemas Operacionais;2
+611;128B_092_ICSOR;128;213;Instalacao e Configuracao de Sistemas Operacionais de Redes;2
+612;128B_092_ICS;128;213;Instalacao e Configuracao† do SGBD I;2
+613;128B_092_PPI;128;213;Projeto Profissional Interdisciplinar II;2
+614;128C_092_ICS;128;213;Instalacao e Configuracao do SGBD II;3
+615;128C_092_MD;128;213;Modelagem de Dados;3
+616;128C_092_MPN;128;213;Modelos de Processos de Negocios;3
+617;128C_092_PPI;128;213;Projeto Profissional Interdisciplinar III;3
+618;128C_092_TDS;128;213;Tecnologia de Desenvolvimento de Sistemas;3
+619;128D_092_ICS;128;213;Instalacao e Configuracao do SGBD III;4
+620;128D_092_LBD;128;213;Linguagem de Banco de Dados;4
+621;128D_092_PPI;128;213;Projeto Profissional Interdisciplinar IV;4
+622;128D_092_TIGBD;128;213;Tecnologia de Implementacao e Gerenciamento de Banco de Dados;4
+623;128D_092_TODBD;128;213;Tecnologia para Otimizacao de Desempenho de Banco de Dados;4
+624;201_092_AP;121;213;Algoritmos e Programacao I;1
+625;201_092_FC;121;213;Fundamentos da Computacao;1
+626;201_092_LP;121;214;Lingua Portuguesa I;1
+627;201_092_MC;121;211;Matematica para Computacao I;1
+628;201_092_PPI;121;213;Projeto Profissional Interdisciplinar I;1
+629;202_092_AP;121;213;Algoritmos e Programacao II;2
+630;202_092_FCC;121;213;Fisica Para Ciencia da Computacao;2
+631;202_092_LP;121;214;Lingua Portuguesa II;2
+632;202_092_MC;121;211;Matematica para Computacao II;2
+633;202_092_PPI;121;213;Projeto Profissional Interdisciplinar II;2
+634;203_092_E;121;211;Estatistica;3
+635;203_092_ED;121;213;Estrutura de Dados;3
+636;203_092_LP;121;213;Laboratorio de Programacao I;3
+637;203_092_MC;121;211;Matematica para Computacao III;3
+638;203_092_PPI;121;213;Projeto Profissional Interdisciplinar III;3
+639;204_092_FLD;121;213;Fundamentos de Logica Digital;4
+640;204_092_LP;121;213;Laboratorio de Programacao II;4
+641;204_092_MC;121;211;Matematica para Computacao IV;4
+642;204_092_PPI;121;213;Projeto Profissional Interdisciplinar IV;4
+643;204_092_FCC;121;213;Fisica Para Ciencia da Computacao;4
+644;204_092_TC;121;213;Teoria da Computacao;4
+645;205_092_AA;121;213;Analise de Algoritmos;5
+646;205_092_BD;121;213;Banco de Dados I;5
+647;205_092_ES;121;212;Engenharia de Software I;5
+648;205_092_ITG;121;213;Introducao a† Teoria dos Grafos;5
+649;205_092_PPI;121;213;Projeto Profissional Interdisciplinar V;5
+650;206_092_BD;121;213;Banco de Dados II;6
+651;206_092_ES;121;212;Engenharia de Software II;6
+652;206_092_LFA;121;213;Linguagens Formais e Automatos;6
+653;206_092_PP;121;213;Paradigmas de Programacao;6
+654;206_092_PPI;121;213;Projeto Profissional Interdisciplinar VI;6
+655;206_092_SO;121;213;Sistemas Operacionais I;6
+656;301_092_CI;122;216;Contabilidade Introdutoria I;1
+657;301_092_IB;122;212;Informatica Basica;1
+658;301_092_LP;122;214;Lingua Portuguesa I;1
+659;301_092_M;122;211;Matematica;1
+660;301_092_PPI;122;216;Projeto Profissional Interdisciplinar I;1
+661;302_092_CI;122;216;Contabilidade Introdutoria II;2
+662;302_092_FA;122;215;Fundamentos da Administracao;2
+663;302_092_LP;122;214;Lingua Portuguesa II;2
+664;302_092_MF;122;211;Matematica Financeira;2
+665;302_092_PPI;122;216;Projeto Profissional Interdisciplinar II;2
+666;303_081_CC;122;216;Contabilidade de Custos;3
+667;303_081_CI;122;216;Contabilidade Intermediaria;3
+668;303_081_DC;122;215;Direito Comercial;3
+669;303_081_E;122;216;Economia;3
+670;303_081_PPI;122;216;Projeto Profissional Interdisciplinar III;3
+671;303_092_CC;122;216;Contabilidade de Custos;3
+672;303_092_CI;122;216;Contabilidade Intermediaria;3
+673;303_092_DE;122;215;Direito Empresarial;3
+674;303_092_E;122;216;Economia;3
+675;303_092_PPI;122;216;Projeto Profissional Interdisciplinar III;3
+676;304_081_CPO;122;216;Contabilidade Publica e Orcamento;4
+677;304_081_E;122;211;Estatistica;4
+678;304_081_FE;122;215;Filosofia e etica;4
+679;304_081_LT;122;215;Legislacao Trabalhista;4
+680;304_081_PPI;122;216;Projeto Profissional Interdisciplinar I V;4
+681;304_081_PO;122;215;Psicologia das Organizacoes;4
+682;305_081_AFOE;122;215;Administracao Financeira e Orcamento Empresarial;5
+683;305_081_DPFT;122;215;Direito e Planejamento Fiscal Tributario;5
+684;305_081_OSM;122;212;Organizacao, Sistemas e Metodos;5
+685;305_081_PPI;122;216;Projeto Profissional Interdisciplinar V;5
+686;305_081_TC;122;216;Teoria da Contabilidade;5
+687;306_081_ASI;122;215;Administracao de Sistemas de Informacoes;6
+688;306_081_ADC;122;216;Analise das Demonstracoes Contabeis;6
+689;306_081_CSE;122;216;Contabilidade de Instituicoes Financeiras;6
+690;306_081_CG;122;216;Contabilidade Gerencial;6
+691;306_081_PPI;122;216;Projeto Profissional Interdisciplinar VI;6
+692;307_081_CAS;122;216;Contabilidade Aplicada I (Seguros);7
+693;307_081_CACC;122;216;Contabilidade Aplicada II (Construcao Civil);7
+694;307_081_CA;122;216;Contabilidade Avancada;7
+695;307_081_CI;122;216;Contabilidade Internacional;7
+696;307_081_TCC;122;216;Trabalho de Conclusao de Curso;7
+697;308_081_A;122;216;Auditoria;8
+698;308_081_CS;122;216;Contabilidade Social;8
+699;308_081_C;122;216;Controladoria;8
+700;308_081_PC;122;216;Pericia Contabil;8
+701;308_081_TCC;122;216;Trabalho de Conclusao de Curso;8
+702;136001DTEC;136;213;Desenho Tecnico e Computacional;1
+703;136001EEI;136;213;Engenharia e Inovacao;1
+704;136001AEP;136;213;Algoritmos e Programacao;1
+705;136001EEPA;136;211;Estatistica e Probabilidade Aplicada;1
+706;136001C;136;214;Comunicacao;1
+707;136002CAaÄìU;136;211;Calculo Aplicado aÄì Uma Variavel;2
+708;136002LDME;136;211;Laboratorio de Matematica e Fisica;2
+709;136002QGEC;136;213;Quimica Geral e Ciencia dos Materiais;2
+710;136002CIER;136;213;Criatividade, ideacao e resolucao de problemas;2
+711;136002GDO;136;215;Gestao das Organizacoes;2
+712;136003SDD;136;213;Sistemas Digitais;3
+713;136003CNC;136;211;Calculo Numerico Computacional;3
+714;136003CAaÄìV;136;211;Calculo Aplicado aÄì Varias Variaveis;3
+715;136003FaÄìDE;136;213;Fisica aÄì Dinamica e Termodinamica;3
+716;136003MDSaÄì;136;213;Mecanica dos solidos aÄì Estatica;3
+717;136004DIDP;136;213;Desenvolvimento Integrado de Produtos;4
+718;136004EAAD;136;211;Estatistica Aplicada ao Data Science;4
+719;136004TDP;136;213;Tecnicas de Programacao;4
+720;136004ETT;136;213;Empreendedorismo Tecnologico;4
+721;136004FDT;136;213;Fenomenos de Transporte;4
+722;136005FaÄìOE;136;213;Fisica aÄì Ondas, Eletricidade e Magnetismo;5
+723;136005aÅLC;136;211;algebra Linear Computacional;5
+724;136005SESD;136;213;Seguranca e Saude do Trabalho;5
+725;136005CEI;136;213;Circuitos Eletricos I;5
+726;136005DHES;136;213;Desenvolvimento Humano e Social;5
+727;136006EDD;136;213;Estrutura de Dados;6
+728;136006POAO;136;213;Programacao Orientada a Objetos;6
+729;136006ADCE;136;213;Arquitetura de Computadores e Microprocessadores;6
+730;136006EDS;136;212;Engenharia de Software;6
+731;136006AECB;136;213;Antropologia e Cultura Brasileira;6
+732;136007SES;136;213;Sinais e Sistemas;7
+733;136007FDRD;136;213;Fundamentos de Redes de Computadores;7
+734;136007EAA;136;213;Eletronica Analogica;7
+735;136007MEI;136;213;Microcontroladores e IOT;7
+736;136007SANI;136;213;Sistemas Automatizados na Industria 4.0;7
+737;136008SOO;136;213;Sistemas Operacionais;8
+738;136008POET;136;213;Pesquisa, Ordenacao e Tecnicas de Armazenamento;8
+739;136008TERD;136;213;Telecomunicacoes e Redes Digitais;8
+740;136008PFDC;136;213;Pre-Projeto Final de Curso em Engenharia;8
+741;136008PDDS;136;213;Processamento Digital de Sinais;8
+742;136009PDDI;136;213;Processamento Digital de Imagens;9
+743;136009BDD;136;213;Banco de Dados;9
+744;136009OII;136;213;Optativa I;9
+745;136009PFDC;136;213;Projeto Final de Curso em Engenharia;9
+746;136009ESEE;136;213;Estagio Supervisionado em Engenharia;9
+747;136009LFEA;136;213;Linguagens Formais e Automatos;9
+748;1360010DDSP;136;213;Desenvolvimento de Software para Web;10
+749;1360010ADA;136;213;Analise de Algoritmos;10
+750;1360010OII;136;213;Optativa II;10
+751;1360010ACC;136;213;Atividades Complementares;10
+752;1360010ADSD;136;213;Arquitetura de Sistemas Distribuidos;10
+753;1360010TDGE;136;213;Teoria dos Grafos e Pesquisa Operacional;10
+754;1360010IAEA;136;213;Inteligencia Artificial e Aprendizado de Maquina;10
+755;820A_092_FC;141;216;Fundamentos da Contabilidade;1
+756;820A_092_IB;141;212;Informatica Basica;1
+757;820A_092_LP;141;214;Lingua Portuguesa;1
+758;820A_092_MA;141;211;Matematica Aplicada;1
+759;820A_092_PPI;141;216;Projeto Profissional Interdisciplinar I;1
+760;820A_101_FC;141;216;Fundamentos da Contabilidade;1
+761;820A_101_IB;141;212;Informatica Basica;1
+762;820A_101_LP;141;214;Lingua Portuguesa;1
+763;820A_101_MA;141;211;Matematica Aplicada;1
+764;820A_101_PPI;141;216;Projeto Profissional Interdisciplinar I;1
+765;820B_092_ACC;141;216;Analise de Credito e Cobranca;2
+766;820B_092_EM;141;216;Economia e Mercado;2
+767;820B_092_MF;141;211;Matematica Financeira;2
+768;820B_092_MFC;141;216;Mercado Financeiro e de Capitais;2
+769;820B_092_PPI;141;216;Projeto Profissional Interdisciplinar II;2
+770;820C_081_ACG;141;215;Administracao de Capital de Giro;3
+771;820C_081_AC;141;216;Analise de Custos;3
+772;820C_081_AI;141;216;Analise de Investimentos;3
+773;820C_081_ADF;141;216;Analise Demonstracoes Financeiras;3
+774;820C_081_PPI;141;216;Projeto Profissional Interdisciplinar III;3
+775;820C_092_ADF;141;216;Analise das Demonstracoes Financeiras;3
+776;820C_092_AICG;141;216;Analise de Investimentos e Capital de Giro;3
+777;820C_092_EA;141;211;Estatistica Aplicada;3
+778;820C_092_GCP;141;216;Gestao de Custos e Precos;3
+779;820C_092_PPI;141;216;Projeto Profissional Interdisciplinar III;3
+780;820D_081_FC;141;216;Financas Corporativas;4
+781;820D_081_GL;141;216;Gerencia e Lideranca;4
+782;820D_081_OCOI;141;216;Operacoes de Cambio e Operacoes Internacionais;4
+783;820D_081_PO;141;216;Planejamento Orcamentario;4
+784;820D_081_PPI;141;216;Projeto Profissional Interdisciplinar IV;4
+785;820E_081_C;141;216;Controladoria;5
+786;820E_081_DRF;141;216;Derivativos e Riscos Financeiros;5
+787;820E_081_OB;141;216;Operacoes Bancarias;5
+788;820E_081_PT;141;216;Planejamento Tributario;5
+789;820E_081_PPI;141;216;Projeto Profissional Interdisciplinar V;5
+790;827A_092_FE;139;217;Fundamentos de Eletronica;1
+791;827A_092_IA;139;212;Informatica Basica;1
+792;827A_092_LP;139;214;Lingua Portuguesa;1
+793;827A_092_MA;139;211;Matematica Aplicada;1
+794;827A_092_PPI;139;217;Projeto Profissional Interdisciplinar I;1
+795;827B_092_FHD;139;217;Fundamentos de Help Desk / Service Desk;2
+796;827B_092_FSO;139;213;Fundamentos de Sistemas Operacionais;2
+797;827B_092_ICSO;139;217;Instalacao e Configuracao de Sistemas Operacionais de Redes Windows;2
+798;827B_092_MMBM;139;217;Montagem e Manutencao Basica de Micros;2
+799;827B_092_PPI;139;217;Projeto Profissional Interdisciplinar II;2
+800;827C_092_CR;139;217;Cabeamento de Redes;3
+801;827C_092_FRC;139;217;Fundamentos de Redes de Computadores;3
+802;827C_092_ICSO;139;217;Instalacao e Configuracao de Sistemas Operacionais de Redes Linux;3
+803;827C_092_PPI;139;217;Projeto Profissional Interdisciplinar III;3
+804;827C_092_TIRH;139;217;Tecnicas de Integracao de Redes Heterogeneas;3
+805;827D_081_E;139;215;Empreendedorismo;4
+806;827D_081_PPI;139;217;Projeto Profissional Interdisciplinar IV;4
+807;827D_081_SRC;139;217;Seguranca de Redes de Computadores;4
+808;827D_081_TGDRC;139;217;Tecnicas de Gerenciamento e Desempenho de Redes de Computadores;4
+809;827D_092_FIERC;139;217;Fundamentos de Infraestrutura de Redes de Computadores;4
+810;827D_092_LC;139;215;Legislacao e Compliance;4
+811;827D_092_PPI;139;217;Projeto Profissional Interdisciplinar IV;4
+812;827D_092_TGDRC;139;217;Tecnicas de Gerenciamento e Desempenho de Redes de Computadores;4
+813;827E_081_LEP;139;215;Legislacao e etica Profissional;5
+814;827E_081_PPI;139;217;Projeto Profissional Interdisciplinar V;5
+815;827E_081_TRGIE;139;217;Tecnicas e Recomendacoes de Gerenciamento de Infraestrutura;5
+816;827E_081_TBD;139;217;Tecnologia de Bancos de Dados;5
+817;131001COM;131;214;Comunicacao;1
+818;131001DES;131;217;Desenho†e†Tecnicas†De†Ilustracao;1
+819;131001INT;131;217;Introducao†Ao†Game†Design;1
+820;131001COM;131;217;Computacao†Grafica†e†Modelagem†3D;1
+821;131001PRO;131;213;Programacao†Para†Games†I;1
+822;131001ROT;131;217;Roteirizacao†De†Jogos;1
+823;131002DES;131;215;Desenvolvimento†Humano†e†Social;2
+824;131002GAM;131;217;Game†Arte;2
+825;131002PRO;131;213;Programacao†Para†Games†II;2
+826;131002MAT;131;211;Matematica†e†Fisica†Aplicada†Aa†Jogos;2
+827;131002ANI;131;217;Animacao†De†Jogos;2
+828;131002PRO;131;215;Processo†De†Negocios†e†Empreendedorismo;2
+829;131003ANT;131;215;Antropologia†e†Cultura†Brasileira;3
+830;131003BAN;131;213;Banco†De†Dados†Aplicado†Aa†Jogos;3
+831;131003TEX;131;217;Texturizacao†3D;3
+832;131003GAM;131;217;Game†Engine;3
+833;131003PRO;131;217;Producao†De†audio†Digital;3
+834;131003MOD;131;217;Modelagem†De†Cenarios†e†Levela†Design;3
+835;131004DES;131;216;Desafios†Contemporaneos;4
+836;131004STO;131;214;Storyboard†e†Linguagem†Audiovisual;4
+837;131004PRO;131;213;Programacao†e†Integracao†De†Jogos;4
+838;131004JOG;131;217;Jogos†Muti†Player;4
+839;131004DES;131;217;Desenvolvimento†De†Jogos†Para†Web;4
+840;131004FUN;131;217;Fundamentos†Para†Certificacao†Tecnica;4
+841;131005ATI;131;217;Atividades†Complementares;5
+842;131005PRO;131;217;Projeto†Integrado;5
+843;131005OPT;131;217;Optativa;5
+844;131005MAR;131;215;Marketing†e†Negocios†Para†Jogos;5
+845;131005BAL;131;217;Balanceamento†Para†Jogos;5
+846;131005INT;131;217;Inteligencia†Artificial†Para†Jogos;5
+847;131005NOV;131;217;Novas†Tendencias†Em†Jogos†Digitais;5
+848;138001A;138;211;algebra;1
+849;138001aÅLL;138;211;algebra Linear;1
+850;138001ACEP;138;211;Analise Combinatoria E Probabilidade;1
+851;138001AECB;138;215;Antropologia E Cultura Brasileira;1
+852;138001ASPE;138;218;Aspectos Sociais, Politicos E Legais Da Educacao;1
+853;138001ACC;138;218;Atividades Complementares;1
+854;138002AEC;138;218;Avaliacao E Curriculo;2
+855;138002CAA;138;211;Calculo Avancado;2
+856;138002C;138;214;Comunicacao;2
+857;138002D;138;218;Didatica;2
+858;138002EII;138;218;Educacao Inclusiva;2
+859;138002EAA;138;211;Equacoes Algebricas;2
+860;138003ESI;138;218;Estagio Supervisionado I;3
+861;138003ESI;138;218;Estagio Supervisionado Ii;3
+862;138003ESI;138;218;Estagio Supervisionado Iii;3
+863;138003ESI;138;218;Estagio Supervisionado Iv;3
+864;138003EDD;138;211;Estatistica Descritiva;3
+865;138003FGG;138;213;Fisica Geral;3
+866;138004FDVV;138;211;Funcoes De Varias Variaveis Reais;4
+867;138004FPP;138;211;Funcoes Polinomiais;4
+868;138004FDA;138;211;Fundamentos Da Analise†;4
+869;138004GAA;138;211;Geometria Analitica;4
+870;138004GEE;138;211;Geometria Euclidiana;4
+871;138005GVV;138;211;Geometria Vetorial;5
+872;138005GEE;138;218;Gestao Escolar;5
+873;138005HDE;138;219;Historia Da Educacao;5
+874;138005HEFD;138;219;Historia E Filosofia Da Matematica;5
+875;138005IEE;138;211;Inferencia Estatistica;5
+876;138006I;138;211;Integrais;6
+877;138006IaÄaÅ;138;211;Introducaoa algebra;6
+878;138006LDM;138;211;Laboratorio De Matematica;6
+879;138006L;138;214;Libras;6
+880;138006LED;138;211;Limites E Derivadas;6
+881;138007MCC;138;218;Metodologia Cientifica;7
+882;138007MEPD;138;211;Metodologia E Pratica De Ensino De Matematica: Ensino Fundamental II E Eja;7
+883;138007MEPD;138;211;Metodologia E Pratica De Ensino De Matematica: Ensino Medio E Eja;7
+884;138007NDFM;138;213;Nocoes De Fisica Moderna;7
+885;138007O;138;218;Optativa;7
+886;138008PIEE;138;218;Projeto Integrador: Educacao E Sociedade;8
+887;138008PDE;138;218;Psicologia Da Educacao;8
+888;138008TNE;138;218;Tecnologia Na Educacao;8
+889;138008T;138;211;Trigonometria;8
+890;901_092_HE;137;219;Historia da Educacao;1
+891;901_092_IB;137;212;Informatica Basica;1
+892;901_092_LP;137;214;Lingua Portuguesa I;1
+893;901_092_PE;137;218;Pratica de Ensino I;1
+894;901_092_SE;137;218;Sociologia da Educacao;1
+895;901_092_PPI;137;218;Projeto Profissional Interdisciplinar I;1
+896;902_092_FE;137;218;Filosofia da Educacao;2
+897;902_092_LP;137;214;Lingua Portuguesa II;2
+898;902_092_PEN;137;218;Pratica de Ensino II;2
+899;902_092_PPI;137;218;Projeto Profissional Interdisciplinar II;2
+900;902_092_PE;137;218;Psicologia da Educacao;2
+901;902_092_TE;137;218;Tecnologia Educacional I;2
+902;903_081_EI;137;218;Educacao Inclusiva;3
+903;903_081_LI;137;218;Literatura Infantil;3
+904;903_081_PE;137;218;Pratica de Ensino III;3
+905;903_081_PPI;137;218;Projeto Profissional Interdisciplinar III;3
+906;903_081_PD;137;218;Psicologia do Desenvolvimento;3
+907;903_081_TE;137;218;Tecnologia Educacional II;3
+908;903_092_EI;137;218;Educacao Inclusiva;3
+909;903_092_LI;137;218;Literatura Infantil;3
+910;903_092_PE;137;218;Pratica de Ensino III;3
+911;903_092_PPI;137;218;Projeto Profissional Interdisciplinar III;3
+912;903_092_PD;137;218;Psicologia do Desenvolvimento;3
+913;903_092_TE;137;218;Tecnologia Educacional II;3
+914;904_081_CP;137;218;Curriculos e Programas;4
+915;904_081_EJA;137;218;Educacao de Jovens e Adultos;4
+916;904_081_EFEB;137;218;Estrutura e Funcionamento da Educacao Basica;4
+917;904_081_GE;137;218;Gestao escolar;4
+918;904_081_PPI;137;218;Projeto Profissional Interdisciplinar IV;4
+919;905_081_CM;137;218;Conhecimento de Mundo;5
+920;905_081_D;137;218;Didatica;5
+921;905_081_FP;137;218;Formacao Pessoal;5
+922;905_081_FEL;137;218;Fundamentos da Educacao Ludica;5
+923;905_081_PPI;137;218;Projeto Profissional Interdisciplinar V;5
+924;906_081_AA;137;218;Avaliacao da Aprendizagem;6
+925;906_081_MEC;137;218;Metodologia do ensino de ciencias;6
+926;906_081_MEG;137;218;Metodologia do ensino de geografia;6
+927;906_081_MEM;137;211;Metodologia do ensino de matematica;6
+928;906_081_TCC;137;218;Orientacao TCC;6
+929;906_081_PPI;137;218;Projeto Profissional Interdisciplinar VI;6
+930;907_081_APMDI;137;218;Avaliacao e Producao de Material Didatico;7
+931;907_081_MAL;137;218;Metodologia da Alfabetizacao;7
+932;907_081_MEHI;137;219;Metodologia do Ensino de Historia;7
+933;907_081_TCOC;137;218;Orientacao TCC;7
+934;907_081_PPIN;137;218;Projeto Profissional Interdisciplinar IV;7
+935;907_081_APMD;137;218;Avaliacao e Producao de Material Didatico;7
+936;907_081_FI;137;218;Fundamentos da Interdisciplinaridade;7
+937;907_081_MA;137;218;Metodologia de alfabetizacao;7
+938;907_081_MEH;137;219;Metodologia do ensino de historia;7
+939;907_081_TCC;137;218;Orientacao TCC;7
+940;907_081_PPI;137;218;Projeto Profissional Interdisciplinar VII;7
+941;816A_092_IB;142;212;Informatica Basica;1
+942;816A_092_LE;142;221;Logistica Empresarial;1
+943;816A_092_LP;142;214;Lingua Portuguesa;1
+944;816A_092_MA;142;211;Matematica Aplicada;1
+945;816A_092_PPI;142;221;Projeto Profissional Interdisciplinar I;1
+946;816A_101_IB;142;212;Informatica Basica;1
+947;816A_101_LE;142;221;Logistica Empresarial;1
+948;816A_101_LP;142;214;Lingua Portuguesa;1
+949;816A_101_MA;142;211;Matematica Aplicada;1
+950;816A_101_PPI;142;221;Projeto Profissional Interdisciplinar I;1
+951;816B_092_EA;142;211;Estatistica Aplicada;2
+952;816B_092_FA;142;215;Fundamentos da Administracao;2
+953;816B_092_GAEM;142;221;Gestao de Armazenamento e Embalagem de Materiais;2
+954;816B_092_GE;142;221;Gestao de Estoque;2
+955;816B_092_PPI;142;221;Projeto Profissional Interdisciplinar II;2
+956;816C_081_GCLF;142;221;Gestao de Custos Logisticos e Fretes;3
+957;816C_081_GRL;142;221;Gestao de Riscos Logisticos;3
+958;816C_081_GTD;142;221;Gestao de Transportes e Distribuicao;3
+959;816C_081_LEC;142;221;Logistica no E-Commerce;3
+960;816C_081_PPI;142;221;Projeto Profissional Interdisciplinar III;3
+961;816C_092_GCLF;142;221;Gestao de Custos Logisticos e Fretes;3
+962;816C_092_GRL;142;221;Gestao de Riscos Logisticos;3
+963;816C_092_GTD;142;221;Gestao de Transportes e Distribuicao;3
+964;816C_092_LE;142;221;Logistica no E-Commerce;3
+965;816C_092_PPI;142;221;Projeto Profissional Interdisciplinar III;3
+966;816D_081_GC;142;221;Gestao de Compras;4
+967;816D_081_LI;142;221;Logistica Internacional;4
+968;816D_081_PPI;142;221;Projeto Profissional Interdisciplinar IV;4
+969;816D_081_SIAL;142;212;Sistemas de Informacoes Aplicados a† Logistica;4
+970;816E_081_DG;142;221;Desenvolvimento Gerencial;5
+971;816E_081_GQACS;142;221;Gestao da Qualidade Aplicada e Customer Service;5
+972;816E_081_ML;142;221;Marketing Logistico;5
+973;816E_081_NE;142;221;Negociacao Empresarial;5
+974;816E_081_PPI;142;221;Projeto Profissional Interdisciplinar V;5
+975;829A_092_FM;143;215;Fundamentos de Marketing;1
+976;829A_092_IB;143;212;Informatica Basica;1
+977;829A_092_LP;143;214;Lingua Portuguesa;1
+978;829A_092_MA;143;211;Matematica Aplicada;1
+979;829A_092_PPI;143;215;Projeto Profissional Interdisciplinar I;1
+980;829A_101_FM;143;215;Fundamentos de Marketing;1
+981;829A_101_IB;143;212;Informatica Basica;1
+982;829A_101_LP;143;214;Lingua Portuguesa;1
+983;829A_101_MA;143;211;Matematica Aplicada;1
+984;829A_101_PPI;143;215;Projeto Profissional Interdisciplinar I;1
+985;829B_092_ASM;143;215;Analise e Segmentacao de Mercado;2
+986;829B_092_EA;143;211;Estatistica Aplicada;2
+987;829B_092_FA;143;215;Fundamentos da Administracao;2
+988;829B_092_PM;143;215;Pesquisa de Mercado;2
+989;829B_092_PPI;143;215;Projeto Profissional Interdisciplinar II;2
+990;829B_092_SIM;143;215;Sistemas de Informacoes em Marketing;2
+991;829C_081_GCD;143;215;Gestao de Canais de Distribuicao;3
+992;829C_081_GP;143;216;Gestao de Precos;3
+993;829C_081_GPSM;143;215;Gestao de Produtos, Servicos e Marcas;3
+994;829C_081_GV;143;215;Gestao de Vendas;3
+995;829C_081_GCP;143;215;Gestao do Composto Promocional;3
+996;829C_081_PPI;143;215;Projeto Profissional Interdisciplinar III;3
+997;829C_092_GCD;143;215;Gestao de Canais de Distribuicao;3
+998;829C_092_GP;143;216;Gestao de Precos;3
+999;829C_092_GPSM;143;215;Gestao de Produtos, Servicos e Marcas;3
+1000;829C_092_GV;143;215;Gestao de Vendas;3
+1001;829C_092_GCP;143;215;Gestao do Composto Promocional;3
+1002;829C_092_PPI;143;215;Projeto Profissional Interdisciplinar III;3
+1003;829D_081_ACM;143;215;Administracao da Comunicacao em Marketing;4
+1004;829D_081_CC;143;215;Comportamento do Consumidor;4
+1005;829D_081_DCCC;143;215;Direito Comercial e Codigo de Consumidor;4
+1006;829D_081_MR;143;215;Marketing de Relacionamento;4
+1007;829D_081_PPI;143;215;Projeto Profissional Interdisciplinar IV;4
+1008;829E_081_DG;143;215;Desenvolvimento Gerencial;5
+1009;829E_081_E;143;215;Empreendedorismo;5
+1010;829E_081_GEM;143;215;Gestao Estrategica de Marketing;5
+1011;829E_081_ME;143;215;Marketing Eletronico;5
+1012;829E_081_PPI;143;215;Projeto Profissional Interdisciplinar V;5
+1013;501_092_HE;124;219;Historia da Educacao;1
+1014;501_092_IB;124;212;Informatica Basica;1
+1015;501_092_LP;124;214;Lingua Portuguesa I;1
+1016;501_092_PE;124;218;Pratica de Ensino I;1
+1017;501_092_SE;124;218;Sociologia da Educacao;1
+1018;501_092_PPI;124;218;Projeto Profissional Interdisciplinar I;1
+1019;502_092_FE;124;218;Filosofia da Educacao;2
+1020;502_092_LP;124;214;Lingua Portuguesa II;2
+1021;502_092_PEN;124;218;Pratica de Ensino II;2
+1022;502_092_PPI;124;218;Projeto Profissional Interdisciplinar II;2
+1023;502_092_PE;124;218;Psicologia da Educacao;2
+1024;502_092_TE;124;218;Tecnologia Educacional I;2
+1025;503_081_EI;124;218;Educacao Inclusiva;3
+1026;503_081_LI;124;218;Literatura Infantil;3
+1027;503_081_PE;124;218;Pratica de Ensino III;3
+1028;503_081_PPI;124;218;Projeto Profissional Interdisciplinar III;3
+1029;503_081_PD;124;218;Psicologia do Desenvolvimento;3
+1030;503_081_TE;124;218;Tecnologia Educacional II;3
+1031;503_092_EI;124;218;Educacao Inclusiva;3
+1032;503_092_LI;124;218;Literatura Infantil;3
+1033;503_092_PE;124;218;Pratica de Ensino III;3
+1034;503_092_PPI;124;218;Projeto Profissional Interdisciplinar III;3
+1035;503_092_PD;124;218;Psicologia do Desenvolvimento;3
+1036;503_092_TE;124;218;Tecnologia Educacional II;3
+1037;504_081_CP;124;218;Curriculos e Programas;4
+1038;504_081_EJA;124;218;Educacao de Jovens e Adultos;4
+1039;504_081_EFEB;124;218;Estrutura e Funcionamento da Educacao Basica;4
+1040;504_081_GE;124;218;Gestao escolar;4
+1041;504_081_PPI;124;218;Projeto Profissional Interdisciplinar IV;4
+1042;505_081_CM;124;218;Conhecimento de Mundo;5
+1043;505_081_D;124;218;Didatica;5
+1044;505_081_FP;124;218;Formacao Pessoal;5
+1045;505_081_FEL;124;218;Fundamentos da Educacao Ludica;5
+1046;505_081_PPI;124;218;Projeto Profissional Interdisciplinar V;5
+1047;506_081_AA;124;218;Avaliacao da Aprendizagem;6
+1048;506_081_MEC;124;218;Metodologia do ensino de ciencias;6
+1049;506_081_MEG;124;218;Metodologia do ensino de geografia;6
+1050;506_081_MEM;124;211;Metodologia do ensino de matematica;6
+1051;506_081_TCC;124;218;Orientacao TCC;6
+1052;506_081_PPI;124;218;Projeto Profissional Interdisciplinar VI;6
+1053;507_081_APMDI;124;218;Avaliacao e Producao de Material Didatico;7
+1054;507_081_MAL;124;218;Metodologia da Alfabetizacao;7
+1055;507_081_MEHI;124;219;Metodologia do Ensino de Historia;7
+1056;507_081_TCOC;124;218;Orientacao TCC;7
+1057;507_081_PPIN;124;218;Projeto Profissional Interdisciplinar IV;7
+1058;507_081_APMD;124;218;Avaliacao e Producao de Material Didatico;7
+1059;507_081_FI;124;218;Fundamentos da Interdisciplinaridade;7
+1060;507_081_MA;124;218;Metodologia de alfabetizacao;7
+1061;507_081_MEH;124;219;Metodologia do ensino de historia;7
+1062;507_081_TCC;124;218;Orientacao TCC;7
+1063;507_081_PPI;124;218;Projeto Profissional Interdisciplinar VII;7
+1064;821A_092_FCD;132;213;Fundamentos de Comunicacao de Dados;1
+1065;821A_092_IA;132;212;Informatica Basica;1
+1066;821A_092_LP;132;214;Lingua Portuguesa;1
+1067;821A_092_MQ;132;211;Matematica Aplicada;1
+1068;821A_092_PPI;132;213;Projeto Profissional Interdisciplinar I;1
+1069;821A_101_FCD;132;213;Fundamentos de Comunicacao de Dados;1
+1070;821A_101_IA;132;212;Informatica Basica;1
+1071;821A_101_LP;132;214;Lingua Portuguesa;1
+1072;821A_101_MQ;132;211;Matematica Aplicada;1
+1073;821A_101_PPI;132;213;Projeto Profissional Interdisciplinar I;1
+1074;821B_092_CR;132;213;Cabeamento de Redes;2
+1075;821B_092_FIE;132;213;Fundamentos de Infraestrutura de redes LAN (Switches);2
+1076;821B_092_FSO;132;213;Fundamentos de Sistemas Operacionais;2
+1077;821B_092_ICSO;132;213;Instalacao e Configuracao de Sistemas Operacionais de Redes Windows;2
+1078;821B_092_PPI;132;213;Projeto Profissional Interdisciplinar II;2
+1079;821B_092_101_CR;132;213;Cabeamento de Redes;2
+1080;821B_092_101_FIE;132;213;Fundamentos de Infraestrutura de redes LAN (Switches);2
+1081;821B_092_101_FSO;132;213;Fundamentos de Sistemas Operacionais;2
+1082;821B_092_101_ICSO;132;213;Instalacao e Configuracao de Sistemas Operacionais de Redes Windows;2
+1083;821B_092_101_PPI;132;213;Projeto Profissional Interdisciplinar II;2
+1084;821C_092_FIE;132;213;Fundamentos de Infraestrutura de redes WAN (Routers);3
+1085;821C_092_ICSO;132;213;Instalacao e Configuracao de Sistemas Operacionais de Redes Linux;3
+1086;821C_092_PPI;132;213;Projeto Profissional Interdisciplinar III;3
+1087;821C_092_TIRH;132;213;Tecnicas de Integracao de Redes Heterogeneas;3
+1088;821D_092_PPI;132;213;Projeto Profissional Interdisciplinar IV;4
+1089;821D_092_SIER;132;213;Seguranca da Infraestrutura de Redes;4
+1090;821D_092_TGMAD;132;213;Tecnicas de Gerenciamento, Monitoracao e Analise de Desempenho;4
+1091;821D_092_TRGIE;132;213;Tecnicas e Recomendacoes de Gerenciamento de Infraestrutura;4
+1092;821E_081_FIRW;132;213;Fundamentos e Implementacao de Redes Wireless;5
+1093;821E_081_GPR;132;213;Gestao e Planejamento de Redes;5
+1094;821E_081_LE;132;215;Legislacao e etica;5
+1095;821E_081_PPI;132;213;Projeto Profissional Interdisciplinar V;5
+1096;821E_081_SR;132;213;Seguranca de Redes;5
+1097;813A_092_FRH;140;215;Fundamentos de Recursos Humanos;1
+1098;813A_092_IB;140;212;Informatica Basica;1
+1099;813A_092_LP;140;214;Lingua Portuguesa;1
+1100;813A_092_MA;140;211;Matematica Aplicada;1
+1101;813A_092_PPI;140;215;Projeto Profissional Interdisciplinar I;1
+1102;813A_101_FRH;140;215;Fundamentos de Recursos Humanos;1
+1103;813A_101_IB;140;212;Informatica Basica;1
+1104;813A_101_LP;140;214;Lingua Portuguesa;1
+1105;813A_101_MA;140;211;Matematica Aplicada;1
+1106;813A_101_PPI;140;215;Projeto Profissional Interdisciplinar I;1
+1107;813B_092_AP;140;215;Administracao de Pessoal;2
+1108;813B_092_ALRH;140;215;Aspectos Legais em Recursos Humanos;2
+1109;813B_092_FA;140;215;Fundamentos da Administracao;2
+1110;813B_092_GSTSO;140;215;Gestao de Seguranca do Trabalho e Saude Ocupacional;2
+1111;813B_092_PPI;140;215;Projeto Profissional Interdisciplinar II;2
+1112;813C_081_DP;140;215;Desenvolvimento Profissional;3
+1113;813C_081_EC;140;215;Educacao Corporativa;3
+1114;813C_081_EA;140;211;Estatistica Aplicada;3
+1115;813C_081_PPI;140;215;Projeto Profissional Interdisciplinar III;3
+1116;813C_081_RS;140;215;Recrutamento e Selecao;3
+1117;813C_092_DP;140;215;Desenvolvimento Profissional;3
+1118;813C_092_EC;140;215;Educacao Corporativa;3
+1119;813C_092_EA;140;211;Estatistica Aplicada;3
+1120;813C_092_PPI;140;215;Projeto Profissional Interdisciplinar III;3
+1121;813C_092_RS;140;215;Recrutamento e Selecao;3
+1122;813D_081_CCO;140;215;Cultura e Clima Organizacional;4
+1123;813D_081_LM;140;215;Lideranca e Motivacao;4
+1124;813D_081_PPI;140;215;Projeto Profissional Interdisciplinar IV;4
+1125;813D_081_SIARH;140;215;Sistemas de Informacoes Aplicado a Recursos Humanos;4
+1126;813D_081_SR;140;215;Sistemas de Remuneracao;4
+1127;813E_081_CIRH;140;215;Consultoria Interna de RH;5
+1128;813E_081_DG;140;215;Desenvolvimento Gerencial;5
+1129;813E_081_GERH;140;215;Gestao Estrategica de Recursos Humanos;5
+1130;813E_081_NS;140;215;Negociacao Sindical;5
+1131;813E_081_PPI;140;215;Projeto Profissional Interdisciplinar V;5
+1132;601_092_LP;133;214;Lingua Portuguesa I;1
+1133;601_092_TS;133;215;Tecnicas Secretariais I;1
+1134;601_092_IB;133;212;Informatica Basica;1
+1135;601_092_M;133;211;Matematica I;1
+1136;601_092_PPI;133;215;Projeto Profissional Interdisciplinar I;1
+1137;602_092_LI;133;214;Lingua Inglesa I;2
+1138;602_092_LP;133;214;Lingua Portuguesa II;2
+1139;602_092_MF;133;211;Matematica Financeira;2
+1140;602_092_PPI;133;215;Projeto Profissional Interdisciplinar II;2
+1141;602_092_TS;133;215;Tecnicas Secretariais II;2
+1142;603_092_CO;133;215;Comportamento Organizacional;3
+1143;603_092_LI;133;214;Lingua Inglesa II;3
+1144;603_092_PPI;133;215;Projeto Profissional Interdisciplinar III;3
+1145;603_092_RELP;133;214;Redacao Empresarial em Lingua Portuguesa;3
+1146;603_092_SO;133;215;Sociologia das Organizacoes;3
+1147;603_092_TS;133;215;Tecnicas Secretariais III;3
+1148;604_081_FAM;133;215;Fundamentos da Administracao e Marketing;4
+1149;604_081_LE;133;214;Lingua Espanhola III;4
+1150;604_081_LI;133;214;Lingua Inglesa III;4
+1151;604_081_LP;133;214;Lingua Portuguesa IV;4
+1152;604_081_PPI;133;215;Projeto Profissional Interdisciplinar IV;4
+1153;604_092_LE;133;214;Lingua Espanhola I;4
+1154;604_092_LI;133;214;Lingua Inglesa III;4
+1155;604_092_NCF;133;216;Nocoes Contabeis e Financas;4
+1156;604_092_PPI;133;215;Projeto Profissional Interdisciplinar IV;4
+1157;604_092_TI;133;212;Tecnologia da Informacao;4
+1158;605_081_EM;133;216;Economia e Mercado;5
+1159;605_081_EEP;133;215;etica e Etiqueta Profissional;5
+1160;605_081_RELI;133;214;Redacao Empresarial em Lingua Inglesa;5
+1161;605_081_RELP;133;214;Redacao Empresarial Lingua Portuguesa;5
+1162;605_081_TCC;133;215;Trabalho de Conclusao de Curso I;5
+1163;606_081_ARH;133;215;Administracao de Recursos Humanos;6
+1164;606_081_RELE;133;214;Redacao Empresarial em Lingua Espanhola;6
+1165;606_081_RIDE;133;215;Relacoes Internacionais e Direito Empresarial;6
+1166;606_081_TAS;133;215;Topicos Avancados em Secretariado;6
+1167;606_081_TCC;133;215;Trabalho de Conclusao de Curso II;6
+1168;701_092_AP;125;213;Algoritmos e Programacao I;1
+1169;701_092_IB;125;212;Informatica Basica;1
+1170;701_092_LP;125;214;Lingua Portuguesa I;1
+1171;701_092_M;125;211;Matematica I;1
+1172;701_092_PPI;125;212;Projeto Profissional Interdisciplinar I;1
+1173;702_092_AP;125;213;Algoritmos e Programacao II;2
+1174;702_092_FA;125;215;Fundamentos da Administracao;2
+1175;702_092_FSI;125;212;Fundamentos de Sistemas de Informacao;2
+1176;702_092_LP;125;214;Lingua Portuguesa II;2
+1177;702_092_M;125;211;Matematica II;2
+1178;702_092_PPI;125;212;Projeto Profissional Interdisciplinar II;2
+1179;703_092_CG;125;216;Contabilidade Geral;3
+1180;703_092_E;125;211;Estatistica I;3
+1181;703_092_ED;125;212;Estrutura de Dados;3
+1182;703_092_PPI;125;212;Projeto Profissional Interdisciplinar III;3
+1183;703_092_TP;125;213;Tecnicas de Programacao I;3
+1184;704_092_BD;125;212;Banco de Dados I;4
+1185;704_092_ESO;125;212;Engenharia de Software I;4
+1186;704_092_E;125;211;Estatistica II;4
+1187;704_092_MPN;125;215;Modelo de Processo de Negocios;4
+1188;704_092_PPI;125;212;Projeto Profissional Interdisciplinar IV;4
+1189;704_092_TP;125;213;Tecnicas de Programacao II;4
+1190;704_092_ES;125;212;Engenharia de Software I;4
+1191;705_092_BD;125;212;Banco de Dados II;5
+1192;705_092_ESO;125;212;Engenharia de Software II;5
+1193;705_092_PO;125;211;Pesquisa Operacional;5
+1194;705_092_PPI;125;212;Projeto Profissional Interdisciplinar V;5
+1195;705_092_TPR;125;213;Tecnicas de Programacao III;5
+1196;706_092_FC;125;215;Financas Coorporativa;6
+1197;706_092_FE;125;212;Fundamentos de E-commerce;6
+1198;706_092_PPI;125;212;Projeto Profissional Interdisciplinar VI;6
+1199;706_092_RCO;125;212;Rede de Computadores I;6
+1200;706_092_SOP;125;212;Sistemas Operacionais;6
+1201;706_092_USI;125;212;Usabilidade de Sistemas;6
+1202;707_081_AIO;125;215;Analise†de Informacoes Organizacionais;7
+1203;707_081_GPS;125;212;Gerencia e Projeto de Sistemas;7
+1204;707_081_RC;125;212;Rede de Computadores II;7
+1205;707_081_SSI;125;212;Seguranca de Sistemas de Informacao;7
+1206;707_081_TCC;125;212;Trabalho de Conclusao de Curso I;7
+1207;708_081_ELTI;125;215;Etica e Legislacao para Tecnologia da Informacao;8
+1208;708_081_GTI;125;212;Gestao da Tecnologia da Informacao;8
+1209;708_081_IE;125;212;Inteligencia Empresarial;8
+1210;708_081_PN;125;215;Plano de Negocios;8
+1211;708_081_STI;125;212;Seguranca da Tecnologia da Informacao;8
+1212;708_081_TCC;125;212;Trabalho de Conclusao de Curso II;8
+1213;1261213ALG;126;211;Algebra;5
+1214;1261214aÅLL;126;211;Algebra Linear;7
+1215;1261215ACP;126;211;Analise Combinatoria E Probabilidade;4
+1216;1261216AEB;126;211;Antropologia E Cultura Brasileira;6
+1217;1261217ASE;126;211;Aspectos Sociais, Politicos E Legais Da Educacao;5
+1218;1261218ATC;126;211;Atividades Complementares;8
+1219;1261219AEC;126;211;Avaliacao E Curriculo;2
+1220;1261220CaÅA;126;211;Calculo Avancado;7
+1221;1261221COM;126;211;Comunicacao;1
+1222;1261222DID;126;211;Didatica;2
+1223;1261223EDI;126;211;Educacao Inclusiva;6
+1224;1261224EQA;126;211;Equacoes Algebricas;2
+1225;1261225ES1;126;211;Estagio Supervisionado I;7
+1226;1261226ES2;126;211;Estagio Supervisionado Ii;4
+1227;1261227ES3;126;211;Estagio Supervisionado Iii;7
+1228;1261228ES4;126;211;Estagio Supervisionado Iv;5
+1229;1261229ESD;126;211;Estatistica Descritiva;8
+1230;1261230FAçG;126;211;Fisica Geral;5
+1231;1261231FDV;126;211;Funcoes De Varias Variaveis Reais;6
+1232;1261232FUP;126;211;Funcoes Polinomiais;7
+1233;1261233FDM;126;211;Fundamentos Da Analise Matematica;7
+1234;1261234GEA;126;211;Geometria Analitica;8
+1235;1261235GEE;126;211;Geometria Euclidiana;5
+1236;1261236GEV;126;211;Geometria Vetorial;2
+1237;1261237GEE;126;211;Gestao Escolar;5
+1238;1261238HDA;126;211;Historia Da Educacao;5
+1239;1261239HED;126;211;Historia E Filosofia Da Matematica;5
+1240;1261240INE;126;211;Inferencia Estatistica;7
+1241;1261241INT;126;211;Integrais;4
+1242;1261242IAA;126;211;Introducao a algebra;5
+1243;1261243LDM;126;211;Laboratorio De Matematica;5
+1244;1261244LIB;126;211;Libras;1
+1245;1261245LED;126;211;Limites E Derivadas;6
+1246;1261246MEC;126;211;Metodologia Cientifica;8
+1247;1261247MED;126;211;Metodologia E Pratica De Ensino De Matematica: Ensino Fundamental Ii E Eja;1
+1248;1261248MED;126;211;Metodologia E Pratica De Ensino De Matematica: Ensino Medio E Eja;3
+1249;1261249NDM;126;211;Nocoes De Fisica Moderna;6
+1250;1261250OPT;126;211;Optativa;8
+1251;1261251PIE;126;211;Projeto Integrador: Educacao E Sociedade;1
+1252;1261252PDE;126;211;Psicologia Da Educacao;8
+1253;1261253TNE;126;211;Tecnologia Na Educacao;4
+1254;1261254TRI;126;211;Trigonometria;8
+500;101_092_FA;120;215;Fundamentos de Administracao;1
+9999;101_092_FA;120;215;Disciplina fora do cat·logo;1

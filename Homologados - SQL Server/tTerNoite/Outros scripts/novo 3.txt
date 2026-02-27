@@ -1,0 +1,12 @@
+CREATE TABLE [loja].CLIENTE
+(
+    id_cliente 		INT NOT NULL,
+    nome_cliente 	VARCHAR(50),
+    email 			VARCHAR(50),
+    telefone 		VARCHAR(15)
+	CONSTRAINT PK_CLIENTE_idcliente PRIMARY KEY (idcliente)
+);
+
+
+ALTER TABLE loja.PEDIDO
+ADD FOREIGN KEY (idproduto) REFERENCES loja.PRODUTO(idproduto)

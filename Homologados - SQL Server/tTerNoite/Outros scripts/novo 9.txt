@@ -1,0 +1,41 @@
+/* Nome do curso: [Insira o nome do curso aqui]
+-- Nome da disciplina: [Insira o nome da disciplina aqui]
+-- RA						: [Insira o RA aqui], 
+   Nome completo			: [Insira o nome completo aqui]
+-- Data de criação do script: [Insira a data de criação aqui]
+-- Objetivo do script		: Criar o banco de dados BDFmu2023, schema 
+							  numero do ra e as tabelas TIME, PATROCINADOR
+							  e PATROCINIO com suas respectivas PKs e FKs.
+*/
+CREATE DATABASE IF NOT EXISTS BDFmu2023;
+USE BDFmu2023;
+GO
+CREATE SCHEMA IF NOT EXISTS [numero do ra];
+GO
+CREATE TABLE IF NOT EXISTS [numero do ra].PATROCINADOR 
+(
+    cnpjpatrocinador 	varchar(14) not null,
+    codpatrocinio 		int 		not null,
+    tipopatrocinio 		varchar(50) not null,
+    endereco 			varchar(200)not null,
+    telefone 			varchar(20) not null,
+    email 				varchar(100)not null,
+    CONSTRAINT PK_PATROCINADOR_cnpjpatrocinador	PRIMARY KEY (cnpjpatrocinador)
+);
+CREATE TABLE IF NOT EXISTS [numero do ra].TIME 
+(
+    cnpjtime 		varchar(14) 	not null,
+    nometime 		varchar(100) 	not null,
+    datafundacao 	date 			not null,
+    telefone 		varchar(20) 	not null,
+    CONSTRAINT PK_TIME_cnpjtime	PRIMARY KEY (cnpjtime)
+);
+CREATE TABLE IF NOT EXISTS [numero do ra].PATROCINIO 
+(
+    cnpjtime 		 varchar(14) 	not null,
+    cnpjpatrocinador varchar(14) 	not null,
+    CONSTRAINT PK_TIME_cnpjtime					PRIMARY KEY (cnpjtime)
+	CONSTRAINT PK_PATROCINADOR_cnpjpatrocinador	PRIMARY KEY (cnpjpatrocinador)
+    CONSTRAINT FK_TIME_cnpjtime 				FOREIGN KEY (cnpjtime) 			REFERENCES [numero do ra].TIME(cnpjtime),
+    CONSTRAINT FK_PATROCINADOR_cnpjpatrocinador FOREIGN KEY (cnpjpatrocinador)  REFERENCES [numero do ra].PATROCINADOR(cnpjpatrocinador)
+);
